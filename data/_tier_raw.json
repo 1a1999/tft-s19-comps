@@ -1,0 +1,3526 @@
+[
+  {
+    "name": "合奏·娑娜&史密奇",
+    "score": 62.7,
+    "rawScore": 46.35,
+    "tier": "T2",
+    "avgRank": 3.07,
+    "top4Rate": 0.71,
+    "top1Rate": 0.419,
+    "playRate": 0.095,
+    "top1Share": 0.01,
+    "top4Share": 0.005,
+    "risk": 0.336,
+    "sampleAdjustedAvgRank": 3.987,
+    "sampleAdjustedTop4Rate": 0.575,
+    "sampleAdjustedTop1Rate": 0.228,
+    "sampleAdjustedRisk": 0.256,
+    "sampleConfidence": 0.346,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Sona19",
+        "name": "娑娜",
+        "freq": 0.87,
+        "avg_tier": 1.6,
+        "avg_items": 2.7,
+        "cost": 7,
+        "is_mc": true,
+        "needs_3star": false,
+        "stability": 0.59,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Collab19",
+          "DA_Sona19_UniqueTrait"
+        ],
+        "items": {
+          "DA_AdaptiveHelm": {
+            "play_rate": 0.452,
+            "avg_rank": 2.91,
+            "delta": -0.16,
+            "necessity": -0.02
+          },
+          "DA_BlueBuff": {
+            "play_rate": 0.389,
+            "avg_rank": 2.73,
+            "delta": -0.34,
+            "necessity": 0.31
+          },
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.347,
+            "avg_rank": 3.24,
+            "delta": 0.17,
+            "necessity": -0.55
+          },
+          "DA_ArchangelsStaff": {
+            "play_rate": 0.165,
+            "avg_rank": 2.8,
+            "delta": -0.27,
+            "necessity": 0.11
+          },
+          "DA_RabadonsDeathcap": {
+            "play_rate": 0.159,
+            "avg_rank": 2.8,
+            "delta": -0.27,
+            "necessity": 0.1
+          }
+        }
+      },
+      {
+        "id": "DA_Smeech19",
+        "name": "史密奇",
+        "freq": 0.42,
+        "avg_tier": 1.6,
+        "avg_items": 2.3,
+        "cost": 7,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.62,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Jazz19",
+          "DA_Mosher19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.159,
+            "avg_rank": 2.28,
+            "delta": -0.79,
+            "necessity": -0.21
+          }
+        }
+      },
+      {
+        "id": "DA_DrMundo19",
+        "name": "蒙多医生",
+        "freq": 0.56,
+        "avg_tier": 1.6,
+        "avg_items": 1.9,
+        "cost": 5,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.63,
+        "slot_weight": 1,
+        "traits": [
+          "DA_DrMundo19_UniqueTrait",
+          "DA_Manager19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.378,
+            "avg_rank": 2.28,
+            "delta": -0.79,
+            "necessity": 0.11
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.267,
+            "avg_rank": 2.27,
+            "delta": -0.8,
+            "necessity": -0.01
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.201,
+            "avg_rank": 2.19,
+            "delta": -0.88,
+            "necessity": 0.11
+          },
+          "DA_Crownguard": {
+            "play_rate": 0.172,
+            "avg_rank": 2.16,
+            "delta": -0.91,
+            "necessity": 0.15
+          }
+        }
+      },
+      {
+        "id": "DA_Leona19",
+        "name": "蕾欧娜",
+        "freq": 0.59,
+        "avg_tier": 1.7,
+        "avg_items": 1.0,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.66,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_KDA19",
+          "DA_Manager19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.167,
+            "avg_rank": 3.02,
+            "delta": -0.05,
+            "necessity": -0.31
+          }
+        }
+      },
+      {
+        "id": "DA_Galio19",
+        "name": "加里奥",
+        "freq": 0.56,
+        "avg_tier": 1.6,
+        "avg_items": 0.3,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.54,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Frontman19",
+          "DA_Jazz19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.034,
+            "avg_rank": 4.57,
+            "delta": 1.5,
+            "necessity": -1.53
+          }
+        }
+      },
+      {
+        "id": "DA_KSante19",
+        "name": "奎桑提",
+        "freq": 0.44,
+        "avg_tier": 1.6,
+        "avg_items": 0.3,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.54,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_Heartsteel19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.043,
+            "avg_rank": 3.87,
+            "delta": 0.8,
+            "necessity": -0.36
+          }
+        }
+      },
+      {
+        "id": "DA_Swain19",
+        "name": "斯维因",
+        "freq": 0.35,
+        "avg_tier": 1.6,
+        "avg_items": 0.4,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.54,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_DemonVision19",
+          "DA_Frontman19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.041,
+            "avg_rank": 4.37,
+            "delta": 1.3,
+            "necessity": -0.7
+          }
+        },
+        "alternatives": [
+          {
+            "id": "DA_Nunu19",
+            "name": "努努和威朗普",
+            "freq": 0.23,
+            "avg_tier": 1.6,
+            "avg_items": 1.3,
+            "cost": 5,
+            "stability": 0.65,
+            "traits": [
+              "DA_Frontman19",
+              "DA_Nunu19_UniqueTrait"
+            ],
+            "slot_weight": 1
+          }
+        ]
+      },
+      {
+        "id": "DA_Mel19",
+        "name": "梅尔",
+        "freq": 0.39,
+        "avg_tier": 1.6,
+        "avg_items": 1.3,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.61,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_RnB19"
+        ],
+        "items": {
+          "DA_VoidStaff": {
+            "play_rate": 0.221,
+            "avg_rank": 2.68,
+            "delta": -0.39,
+            "necessity": 0.18
+          },
+          "DA_Morellonomicon": {
+            "play_rate": 0.192,
+            "avg_rank": 2.89,
+            "delta": -0.18,
+            "necessity": -0.09
+          }
+        }
+      },
+      {
+        "id": "DA_Garen19",
+        "name": "盖伦",
+        "freq": 0.34,
+        "avg_tier": 1.7,
+        "avg_items": 1.3,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.73,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_Garen19_UniqueTrait"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.216,
+            "avg_rank": 2.73,
+            "delta": -0.34,
+            "necessity": 0.19
+          },
+          "DA_SteraksGage": {
+            "play_rate": 0.192,
+            "avg_rank": 2.77,
+            "delta": -0.3,
+            "necessity": 0.2
+          }
+        }
+      },
+      {
+        "id": "DA_Rakan19",
+        "name": "洛",
+        "freq": 0.18,
+        "avg_tier": 1.6,
+        "avg_items": 2.1,
+        "cost": 7,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.55,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_Rakan19_UniqueTrait"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.183,
+            "avg_rank": 1.32,
+            "delta": -1.75,
+            "necessity": -0.08
+          }
+        }
+      }
+    ],
+    "count": 3805,
+    "tier_rank": 1
+  },
+  {
+    "name": "古典乐·弗拉基米尔&烬",
+    "score": 58.29,
+    "rawScore": 43.72,
+    "tier": "T2",
+    "avgRank": 4.18,
+    "top4Rate": 0.553,
+    "top1Rate": 0.164,
+    "playRate": 0.794,
+    "top1Share": 0.034,
+    "top4Share": 0.03,
+    "risk": 0.233,
+    "sampleAdjustedAvgRank": 4.234,
+    "sampleAdjustedTop4Rate": 0.544,
+    "sampleAdjustedTop1Rate": 0.157,
+    "sampleAdjustedRisk": 0.229,
+    "sampleConfidence": 0.816,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Vladimir19",
+        "name": "弗拉基米尔",
+        "freq": 0.88,
+        "avg_tier": 1.7,
+        "avg_items": 3.0,
+        "cost": 5,
+        "is_mc": true,
+        "needs_3star": false,
+        "stability": 0.74,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_Virtuosos19"
+        ],
+        "items": {
+          "DA_Morellonomicon": {
+            "play_rate": 0.506,
+            "avg_rank": 3.66,
+            "delta": -0.52,
+            "necessity": 0.05
+          },
+          "DA_BlueBuff": {
+            "play_rate": 0.459,
+            "avg_rank": 3.5,
+            "delta": -0.68,
+            "necessity": 0.33
+          },
+          "DA_AdaptiveHelm": {
+            "play_rate": 0.27,
+            "avg_rank": 3.52,
+            "delta": -0.66,
+            "necessity": 0.19
+          },
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.218,
+            "avg_rank": 3.64,
+            "delta": -0.54,
+            "necessity": 0.02
+          },
+          "DA_SpearOfShojin": {
+            "play_rate": 0.198,
+            "avg_rank": 3.55,
+            "delta": -0.63,
+            "necessity": 0.14
+          },
+          "DA_VoidStaff": {
+            "play_rate": 0.186,
+            "avg_rank": 3.71,
+            "delta": -0.47,
+            "necessity": -0.06
+          },
+          "DA_RabadonsDeathcap": {
+            "play_rate": 0.157,
+            "avg_rank": 3.64,
+            "delta": -0.54,
+            "necessity": 0.02
+          }
+        }
+      },
+      {
+        "id": "DA_Jhin19",
+        "name": "烬",
+        "freq": 0.88,
+        "avg_tier": 1.7,
+        "avg_items": 2.9,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.75,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Encore19",
+          "DA_Virtuosos19"
+        ],
+        "items": {
+          "DA_InfinityEdge": {
+            "play_rate": 0.851,
+            "avg_rank": 3.62,
+            "delta": -0.56,
+            "necessity": 0.15
+          },
+          "DA_LastWhisper": {
+            "play_rate": 0.733,
+            "avg_rank": 3.65,
+            "delta": -0.53,
+            "necessity": -0.17
+          },
+          "DA_Deathblade": {
+            "play_rate": 0.522,
+            "avg_rank": 3.59,
+            "delta": -0.59,
+            "necessity": -0.12
+          }
+        }
+      },
+      {
+        "id": "DA_Mel19",
+        "name": "梅尔",
+        "freq": 0.77,
+        "avg_tier": 1.6,
+        "avg_items": 1.0,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.64,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_RnB19"
+        ],
+        "items": {
+          "DA_VoidStaff": {
+            "play_rate": 0.11,
+            "avg_rank": 2.84,
+            "delta": -1.34,
+            "necessity": 0.29
+          },
+          "DA_Morellonomicon": {
+            "play_rate": 0.107,
+            "avg_rank": 2.88,
+            "delta": -1.3,
+            "necessity": 0.27
+          }
+        }
+      },
+      {
+        "id": "DA_Lucian19",
+        "name": "卢锡安",
+        "freq": 0.81,
+        "avg_tier": 1.7,
+        "avg_items": 0.2,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.56,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Encore19",
+          "DA_Hitmaker19",
+          "DA_Jazz19"
+        ],
+        "items": {
+          "DA_Component_BFSword": {
+            "play_rate": 0.017,
+            "avg_rank": 3.84,
+            "delta": -0.34,
+            "necessity": -0.34
+          }
+        }
+      },
+      {
+        "id": "DA_Galio19",
+        "name": "加里奥",
+        "freq": 0.82,
+        "avg_tier": 1.8,
+        "avg_items": 0.5,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.6,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Frontman19",
+          "DA_Jazz19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.035,
+            "avg_rank": 3.51,
+            "delta": -0.67,
+            "necessity": -0.4
+          }
+        }
+      },
+      {
+        "id": "DA_KSante19",
+        "name": "奎桑提",
+        "freq": 0.79,
+        "avg_tier": 1.8,
+        "avg_items": 0.5,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.59,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_Heartsteel19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.04,
+            "avg_rank": 3.43,
+            "delta": -0.75,
+            "necessity": -0.05
+          }
+        }
+      },
+      {
+        "id": "DA_Nasus19",
+        "name": "内瑟斯",
+        "freq": 0.86,
+        "avg_tier": 1.8,
+        "avg_items": 0.2,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.61,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_Virtuosos19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.014,
+            "avg_rank": 3.99,
+            "delta": -0.19,
+            "necessity": -0.24
+          }
+        }
+      },
+      {
+        "id": "DA_Thresh19",
+        "name": "锤石",
+        "freq": 0.87,
+        "avg_tier": 1.9,
+        "avg_items": 2.9,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.89,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Frontman19",
+          "DA_Virtuosos19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.862,
+            "avg_rank": 3.63,
+            "delta": -0.55,
+            "necessity": 0.19
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.634,
+            "avg_rank": 3.55,
+            "delta": -0.63,
+            "necessity": 0.17
+          },
+          "DA_Crownguard": {
+            "play_rate": 0.528,
+            "avg_rank": 3.55,
+            "delta": -0.63,
+            "necessity": 0.12
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.247,
+            "avg_rank": 3.58,
+            "delta": -0.6,
+            "necessity": 0.02
+          }
+        }
+      },
+      {
+        "id": "DA_Smeech19",
+        "name": "史密奇",
+        "freq": 0.48,
+        "avg_tier": 1.2,
+        "avg_items": 1.7,
+        "cost": 7,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.22,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Jazz19",
+          "DA_Mosher19"
+        ],
+        "items": {
+          "DA_Hitmaker19_Emblem": {
+            "play_rate": 0.171,
+            "avg_rank": 2.17,
+            "delta": -2.01,
+            "necessity": 0.21
+          },
+          "DA_Bloodthirster": {
+            "play_rate": 0.165,
+            "avg_rank": 2.27,
+            "delta": -1.91,
+            "necessity": 0.05
+          },
+          "DA_SteraksGage": {
+            "play_rate": 0.158,
+            "avg_rank": 2.25,
+            "delta": -1.93,
+            "necessity": 0.08
+          }
+        }
+      }
+    ],
+    "count": 31774,
+    "tier_rank": 2
+  },
+  {
+    "name": "高能流行·萨勒芬妮&吉格斯",
+    "score": 57.25,
+    "rawScore": 42.94,
+    "tier": "T2",
+    "avgRank": 4.29,
+    "top4Rate": 0.533,
+    "top1Rate": 0.186,
+    "playRate": 0.465,
+    "top1Share": 0.023,
+    "top4Share": 0.017,
+    "risk": 0.185,
+    "sampleAdjustedAvgRank": 4.341,
+    "sampleAdjustedTop4Rate": 0.525,
+    "sampleAdjustedTop1Rate": 0.169,
+    "sampleAdjustedRisk": 0.193,
+    "sampleConfidence": 0.722,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Seraphine19_Indie",
+        "name": "萨勒芬妮",
+        "freq": 0.87,
+        "avg_tier": 3.0,
+        "avg_items": 3.0,
+        "cost": 2,
+        "is_mc": true,
+        "needs_3star": true,
+        "stability": 1.0,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Seraphine19_IndieTrait"
+        ],
+        "items": {
+          "DA_VoidStaff": {
+            "play_rate": 0.678,
+            "avg_rank": 3.59,
+            "delta": -0.7,
+            "necessity": 0.76
+          },
+          "DA_SpearOfShojin": {
+            "play_rate": 0.653,
+            "avg_rank": 3.83,
+            "delta": -0.46,
+            "necessity": 0.04
+          },
+          "DA_Morellonomicon": {
+            "play_rate": 0.531,
+            "avg_rank": 3.55,
+            "delta": -0.74,
+            "necessity": 0.57
+          },
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.196,
+            "avg_rank": 4.17,
+            "delta": -0.12,
+            "necessity": -0.46
+          }
+        }
+      },
+      {
+        "id": "DA_Ziggs19",
+        "name": "吉格斯",
+        "freq": 0.87,
+        "avg_tier": 3.0,
+        "avg_items": 2.9,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": true,
+        "stability": 1.0,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_GlitterBomb19",
+          "DA_Swiftstriker19"
+        ],
+        "items": {
+          "DA_GuinsoosRageblade": {
+            "play_rate": 0.9,
+            "avg_rank": 3.78,
+            "delta": -0.51,
+            "necessity": 0.05
+          },
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.718,
+            "avg_rank": 3.79,
+            "delta": -0.5,
+            "necessity": -0.32
+          },
+          "DA_StrikersFlail": {
+            "play_rate": 0.442,
+            "avg_rank": 3.64,
+            "delta": -0.65,
+            "necessity": 0.05
+          }
+        }
+      },
+      {
+        "id": "DA_Lulu19",
+        "name": "璐璐",
+        "freq": 0.87,
+        "avg_tier": 2.8,
+        "avg_items": 0.3,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": true,
+        "stability": 0.94,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_GlitterBomb19"
+        ],
+        "items": {
+          "DA_SpearOfShojin": {
+            "play_rate": 0.034,
+            "avg_rank": 4.15,
+            "delta": -0.14,
+            "necessity": -0.83
+          }
+        }
+      },
+      {
+        "id": "DA_Swain19",
+        "name": "斯维因",
+        "freq": 0.83,
+        "avg_tier": 2.1,
+        "avg_items": 1.2,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.7,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_DemonVision19",
+          "DA_Frontman19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.125,
+            "avg_rank": 3.47,
+            "delta": -0.82,
+            "necessity": 0.01
+          }
+        }
+      },
+      {
+        "id": "DA_Garen19",
+        "name": "盖伦",
+        "freq": 0.52,
+        "avg_tier": 1.7,
+        "avg_items": 1.1,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.66,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_Garen19_UniqueTrait"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.085,
+            "avg_rank": 2.31,
+            "delta": -1.98,
+            "necessity": 0.04
+          }
+        }
+      },
+      {
+        "id": "DA_Kobuko19",
+        "name": "可酷伯",
+        "freq": 0.87,
+        "avg_tier": 3.0,
+        "avg_items": 2.9,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": true,
+        "stability": 1.0,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Frontman19",
+          "DA_GlitterBomb19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.935,
+            "avg_rank": 3.8,
+            "delta": -0.49,
+            "necessity": 0.72
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.475,
+            "avg_rank": 3.76,
+            "delta": -0.53,
+            "necessity": 0.03
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.367,
+            "avg_rank": 3.8,
+            "delta": -0.49,
+            "necessity": -0.04
+          }
+        }
+      },
+      {
+        "id": "DA_Tristana19",
+        "name": "崔丝塔娜",
+        "freq": 0.87,
+        "avg_tier": 2.7,
+        "avg_items": 0.3,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.91,
+        "slot_weight": 1,
+        "traits": [
+          "DA_GlitterBomb19",
+          "DA_Hitmaker19"
+        ],
+        "items": {
+          "DA_Deathblade": {
+            "play_rate": 0.036,
+            "avg_rank": 3.14,
+            "delta": -1.15,
+            "necessity": 0.47
+          }
+        }
+      },
+      {
+        "id": "DA_Teemo19",
+        "name": "提莫",
+        "freq": 0.74,
+        "avg_tier": 1.3,
+        "avg_items": 2.0,
+        "cost": 5,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.27,
+        "slot_weight": 1,
+        "traits": [
+          "DA_GlitterBomb19",
+          "DA_Teemo19_UniqueTrait"
+        ],
+        "items": {
+          "DA_SpearOfShojin": {
+            "play_rate": 0.312,
+            "avg_rank": 2.52,
+            "delta": -1.77,
+            "necessity": 0.18
+          },
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.31,
+            "avg_rank": 2.4,
+            "delta": -1.89,
+            "necessity": 0.3
+          },
+          "DA_StrikersFlail": {
+            "play_rate": 0.139,
+            "avg_rank": 2.35,
+            "delta": -1.94,
+            "necessity": 0.19
+          },
+          "DA_RabadonsDeathcap": {
+            "play_rate": 0.138,
+            "avg_rank": 2.43,
+            "delta": -1.86,
+            "necessity": 0.12
+          }
+        }
+      }
+    ],
+    "count": 18601,
+    "tier_rank": 3
+  },
+  {
+    "name": "五杀乐队·莫德凯撒&凯尔",
+    "score": 55.29,
+    "rawScore": 41.47,
+    "tier": "T2",
+    "avgRank": 4.23,
+    "top4Rate": 0.549,
+    "top1Rate": 0.116,
+    "playRate": 0.248,
+    "top1Share": 0.008,
+    "top4Share": 0.009,
+    "risk": 0.228,
+    "sampleAdjustedAvgRank": 4.332,
+    "sampleAdjustedTop4Rate": 0.53,
+    "sampleAdjustedTop1Rate": 0.12,
+    "sampleAdjustedRisk": 0.222,
+    "sampleConfidence": 0.58,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Mordekaiser19",
+        "name": "莫德凯撒",
+        "freq": 0.9,
+        "avg_tier": 1.8,
+        "avg_items": 3.0,
+        "cost": 5,
+        "is_mc": true,
+        "needs_3star": false,
+        "stability": 0.77,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_GuinsoosRageblade": {
+            "play_rate": 0.64,
+            "avg_rank": 3.41,
+            "delta": -0.82,
+            "necessity": 0.19
+          },
+          "DA_EdgeOfNight": {
+            "play_rate": 0.551,
+            "avg_rank": 3.3,
+            "delta": -0.93,
+            "necessity": 0.37
+          },
+          "DA_Bloodthirster": {
+            "play_rate": 0.533,
+            "avg_rank": 3.48,
+            "delta": -0.75,
+            "necessity": 0.01
+          },
+          "DA_HandOfJustice": {
+            "play_rate": 0.19,
+            "avg_rank": 3.81,
+            "delta": -0.42,
+            "necessity": -0.4
+          }
+        }
+      },
+      {
+        "id": "DA_Kayle19",
+        "name": "凯尔",
+        "freq": 0.9,
+        "avg_tier": 1.8,
+        "avg_items": 2.9,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.82,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Pentakill19",
+          "DA_Swiftstriker19"
+        ],
+        "items": {
+          "DA_GuinsoosRageblade": {
+            "play_rate": 0.656,
+            "avg_rank": 3.49,
+            "delta": -0.74,
+            "necessity": -0.3
+          },
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.592,
+            "avg_rank": 3.33,
+            "delta": -0.9,
+            "necessity": -0.0
+          },
+          "DA_VoidStaff": {
+            "play_rate": 0.431,
+            "avg_rank": 3.24,
+            "delta": -0.99,
+            "necessity": 0.12
+          },
+          "DA_RedBuff": {
+            "play_rate": 0.255,
+            "avg_rank": 3.11,
+            "delta": -1.12,
+            "necessity": 0.27
+          }
+        }
+      },
+      {
+        "id": "DA_Gnar19",
+        "name": "纳尔",
+        "freq": 0.56,
+        "avg_tier": 1.9,
+        "avg_items": 0.1,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.65,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Pentakill19",
+          "DA_Trickshot19"
+        ],
+        "items": {
+          "DA_GuinsoosRageblade": {
+            "play_rate": 0.014,
+            "avg_rank": 3.3,
+            "delta": -0.93,
+            "necessity": 0.04
+          }
+        }
+      },
+      {
+        "id": "DA_Olaf19",
+        "name": "奥拉夫",
+        "freq": 0.89,
+        "avg_tier": 2.0,
+        "avg_items": 0.3,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.65,
+        "slot_weight": 1,
+        "traits": [
+          "DA_DemonVision19",
+          "DA_Juggernaut19",
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.033,
+            "avg_rank": 4.34,
+            "delta": 0.11,
+            "necessity": -0.9
+          }
+        }
+      },
+      {
+        "id": "DA_Yorick19",
+        "name": "约里克",
+        "freq": 0.88,
+        "avg_tier": 1.8,
+        "avg_items": 2.6,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.79,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.603,
+            "avg_rank": 3.25,
+            "delta": -0.98,
+            "necessity": -0.14
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.439,
+            "avg_rank": 3.2,
+            "delta": -1.03,
+            "necessity": -0.04
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.415,
+            "avg_rank": 3.25,
+            "delta": -0.98,
+            "necessity": -0.17
+          },
+          "DA_SunfireCape": {
+            "play_rate": 0.179,
+            "avg_rank": 2.97,
+            "delta": -1.26,
+            "necessity": 0.21
+          }
+        }
+      },
+      {
+        "id": "DA_Viego19",
+        "name": "佛耶戈",
+        "freq": 0.83,
+        "avg_tier": 1.9,
+        "avg_items": 0.6,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.63,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_Mosher19",
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.087,
+            "avg_rank": 3.27,
+            "delta": -0.96,
+            "necessity": 0.25
+          }
+        }
+      },
+      {
+        "id": "DA_Karthus19",
+        "name": "卡尔萨斯",
+        "freq": 0.82,
+        "avg_tier": 1.9,
+        "avg_items": 0.4,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.64,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_SpearOfShojin": {
+            "play_rate": 0.035,
+            "avg_rank": 3.08,
+            "delta": -1.15,
+            "necessity": 0.38
+          }
+        }
+      },
+      {
+        "id": "DA_Swain19",
+        "name": "斯维因",
+        "freq": 0.55,
+        "avg_tier": 1.8,
+        "avg_items": 0.8,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.6,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_DemonVision19",
+          "DA_Frontman19"
+        ],
+        "items": {
+          "DA_Pentakill19_Emblem": {
+            "play_rate": 0.07,
+            "avg_rank": 4.38,
+            "delta": 0.15,
+            "necessity": -1.35
+          }
+        }
+      },
+      {
+        "id": "DA_Locke19",
+        "name": "洛克",
+        "freq": 0.57,
+        "avg_tier": 1.7,
+        "avg_items": 1.4,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.73,
+        "slot_weight": 1,
+        "traits": [
+          "DA_DemonVision19",
+          "DA_Swiftstriker19"
+        ],
+        "items": {
+          "DA_Pentakill19_Emblem": {
+            "play_rate": 0.328,
+            "avg_rank": 3.12,
+            "delta": -1.11,
+            "necessity": -0.28
+          }
+        }
+      }
+    ],
+    "count": 9911,
+    "tier_rank": 4
+  },
+  {
+    "name": "舞者·佛耶戈&贝蕾亚",
+    "score": 55.26,
+    "rawScore": 41.44,
+    "tier": "T2",
+    "avgRank": 4.27,
+    "top4Rate": 0.538,
+    "top1Rate": 0.123,
+    "playRate": 0.165,
+    "top1Share": 0.005,
+    "top4Share": 0.006,
+    "risk": 0.148,
+    "sampleAdjustedAvgRank": 4.376,
+    "sampleAdjustedTop4Rate": 0.52,
+    "sampleAdjustedTop1Rate": 0.125,
+    "sampleAdjustedRisk": 0.182,
+    "sampleConfidence": 0.479,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Viego19",
+        "name": "佛耶戈",
+        "freq": 0.88,
+        "avg_tier": 3.0,
+        "avg_items": 3.0,
+        "cost": 3,
+        "is_mc": true,
+        "needs_3star": true,
+        "stability": 0.98,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_Mosher19",
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_InfinityEdge": {
+            "play_rate": 0.834,
+            "avg_rank": 3.17,
+            "delta": -1.1,
+            "necessity": 0.25
+          },
+          "DA_HandOfJustice": {
+            "play_rate": 0.754,
+            "avg_rank": 3.25,
+            "delta": -1.02,
+            "necessity": -0.12
+          },
+          "DA_EdgeOfNight": {
+            "play_rate": 0.52,
+            "avg_rank": 3.23,
+            "delta": -1.04,
+            "necessity": -0.04
+          },
+          "DA_StrikersFlail": {
+            "play_rate": 0.164,
+            "avg_rank": 2.92,
+            "delta": -1.35,
+            "necessity": 0.34
+          }
+        }
+      },
+      {
+        "id": "DA_Briar19",
+        "name": "贝蕾亚",
+        "freq": 0.88,
+        "avg_tier": 3.0,
+        "avg_items": 2.9,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": true,
+        "stability": 0.98,
+        "slot_weight": 1,
+        "traits": [
+          "DA_IonicSpark19",
+          "DA_Mosher19"
+        ],
+        "items": {
+          "DA_TitansResolve": {
+            "play_rate": 0.554,
+            "avg_rank": 3.09,
+            "delta": -1.18,
+            "necessity": 0.01
+          },
+          "DA_SteraksGage": {
+            "play_rate": 0.477,
+            "avg_rank": 3.05,
+            "delta": -1.22,
+            "necessity": 0.1
+          },
+          "DA_Bloodthirster": {
+            "play_rate": 0.477,
+            "avg_rank": 3.23,
+            "delta": -1.04,
+            "necessity": -0.28
+          },
+          "DA_HandOfJustice": {
+            "play_rate": 0.179,
+            "avg_rank": 3.02,
+            "delta": -1.25,
+            "necessity": 0.03
+          },
+          "DA_Deathblade": {
+            "play_rate": 0.164,
+            "avg_rank": 2.77,
+            "delta": -1.5,
+            "necessity": 0.34
+          }
+        }
+      },
+      {
+        "id": "DA_Garen19",
+        "name": "盖伦",
+        "freq": 0.47,
+        "avg_tier": 1.5,
+        "avg_items": 1.1,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.53,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_Garen19_UniqueTrait"
+        ],
+        "items": {
+          "DA_Evenshroud": {
+            "play_rate": 0.172,
+            "avg_rank": 2.21,
+            "delta": -2.06,
+            "necessity": 0.47
+          }
+        }
+      },
+      {
+        "id": "DA_Amumu19",
+        "name": "阿木木",
+        "freq": 0.84,
+        "avg_tier": 2.8,
+        "avg_items": 2.9,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": true,
+        "stability": 0.93,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Amumu19_UniqueTrait"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.721,
+            "avg_rank": 3.13,
+            "delta": -1.14,
+            "necessity": -0.06
+          },
+          "DA_Crownguard": {
+            "play_rate": 0.419,
+            "avg_rank": 3.12,
+            "delta": -1.15,
+            "necessity": -0.03
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.392,
+            "avg_rank": 3.09,
+            "delta": -1.18,
+            "necessity": -0.01
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.313,
+            "avg_rank": 3.09,
+            "delta": -1.18,
+            "necessity": -0.03
+          },
+          "DA_Evenshroud": {
+            "play_rate": 0.274,
+            "avg_rank": 3.17,
+            "delta": -1.1,
+            "necessity": -0.11
+          },
+          "DA_SunfireCape": {
+            "play_rate": 0.193,
+            "avg_rank": 3.01,
+            "delta": -1.26,
+            "necessity": 0.07
+          }
+        }
+      },
+      {
+        "id": "DA_Camille19",
+        "name": "卡蜜尔",
+        "freq": 0.75,
+        "avg_tier": 2.0,
+        "avg_items": 0.2,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.67,
+        "slot_weight": 1,
+        "traits": [
+          "DA_DemonVision19",
+          "DA_Mosher19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.03,
+            "avg_rank": 3.02,
+            "delta": -1.25,
+            "necessity": -0.32
+          }
+        }
+      },
+      {
+        "id": "DA_Kayn19",
+        "name": "凯隐",
+        "freq": 0.84,
+        "avg_tier": 1.9,
+        "avg_items": 0.1,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.65,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Heartsteel19",
+          "DA_Mosher19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.01,
+            "avg_rank": 2.75,
+            "delta": -1.52,
+            "necessity": 0.53
+          }
+        }
+      },
+      {
+        "id": "DA_Yasuo19",
+        "name": "亚索",
+        "freq": 0.87,
+        "avg_tier": 1.7,
+        "avg_items": 1.2,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.72,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Mosher19",
+          "DA_TrueDamage19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.106,
+            "avg_rank": 2.64,
+            "delta": -1.63,
+            "necessity": -0.27
+          }
+        }
+      },
+      {
+        "id": "DA_Yone19",
+        "name": "永恩",
+        "freq": 0.84,
+        "avg_tier": 1.6,
+        "avg_items": 1.1,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.59,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Heartsteel19",
+          "DA_Mosher19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.085,
+            "avg_rank": 2.54,
+            "delta": -1.73,
+            "necessity": -0.09
+          }
+        }
+      }
+    ],
+    "count": 6594,
+    "tier_rank": 5
+  },
+  {
+    "name": "护卫·贾克斯&内瑟斯",
+    "score": 55.21,
+    "rawScore": 41.41,
+    "tier": "T2",
+    "avgRank": 4.32,
+    "top4Rate": 0.531,
+    "top1Rate": 0.16,
+    "playRate": 0.343,
+    "top1Share": 0.015,
+    "top4Share": 0.012,
+    "risk": 0.255,
+    "sampleAdjustedAvgRank": 4.373,
+    "sampleAdjustedTop4Rate": 0.522,
+    "sampleAdjustedTop1Rate": 0.149,
+    "sampleAdjustedRisk": 0.241,
+    "sampleConfidence": 0.657,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Jax19",
+        "name": "贾克斯",
+        "freq": 0.89,
+        "avg_tier": 3.0,
+        "avg_items": 3.0,
+        "cost": 2,
+        "is_mc": true,
+        "needs_3star": true,
+        "stability": 1.0,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_EDM19",
+          "DA_Swiftstriker19"
+        ],
+        "items": {
+          "DA_TitansResolve": {
+            "play_rate": 0.892,
+            "avg_rank": 3.18,
+            "delta": -1.14,
+            "necessity": 0.31
+          },
+          "DA_SpearOfShojin": {
+            "play_rate": 0.871,
+            "avg_rank": 3.21,
+            "delta": -1.11,
+            "necessity": -0.01
+          },
+          "DA_Bloodthirster": {
+            "play_rate": 0.811,
+            "avg_rank": 3.18,
+            "delta": -1.14,
+            "necessity": 0.22
+          }
+        }
+      },
+      {
+        "id": "DA_Nasus19",
+        "name": "内瑟斯",
+        "freq": 0.89,
+        "avg_tier": 3.0,
+        "avg_items": 3.0,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": true,
+        "stability": 1.0,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_Virtuosos19"
+        ],
+        "items": {
+          "DA_SpiritVisage": {
+            "play_rate": 0.504,
+            "avg_rank": 3.14,
+            "delta": -1.18,
+            "necessity": 0.15
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.49,
+            "avg_rank": 3.31,
+            "delta": -1.01,
+            "necessity": -0.17
+          },
+          "DA_Crownguard": {
+            "play_rate": 0.445,
+            "avg_rank": 3.08,
+            "delta": -1.24,
+            "necessity": 0.24
+          },
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.361,
+            "avg_rank": 3.27,
+            "delta": -1.05,
+            "necessity": -0.08
+          },
+          "DA_SteadfastHeart": {
+            "play_rate": 0.16,
+            "avg_rank": 3.18,
+            "delta": -1.14,
+            "necessity": 0.04
+          }
+        }
+      },
+      {
+        "id": "DA_Vi19",
+        "name": "蔚",
+        "freq": 0.46,
+        "avg_tier": 1.3,
+        "avg_items": 1.9,
+        "cost": 5,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.27,
+        "slot_weight": 1,
+        "traits": [
+          "DA_EDM19",
+          "DA_Juggernaut19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.186,
+            "avg_rank": 2.0,
+            "delta": -2.32,
+            "necessity": 0.02
+          }
+        }
+      },
+      {
+        "id": "DA_Zeri19",
+        "name": "泽丽",
+        "freq": 0.19,
+        "avg_tier": 1.4,
+        "avg_items": 1.4,
+        "cost": 5,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.37,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Swiftstriker19",
+          "DA_Zeri19_UniqueTrait"
+        ],
+        "items": {
+          "DA_SpearOfShojin": {
+            "play_rate": 0.183,
+            "avg_rank": 2.02,
+            "delta": -2.3,
+            "necessity": 0.03
+          }
+        }
+      },
+      {
+        "id": "DA_Seraphine19_Indie",
+        "name": "萨勒芬妮",
+        "freq": 0.67,
+        "avg_tier": 2.8,
+        "avg_items": 2.8,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": true,
+        "stability": 0.94,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Seraphine19_IndieTrait"
+        ],
+        "items": {
+          "DA_Morellonomicon": {
+            "play_rate": 0.659,
+            "avg_rank": 2.99,
+            "delta": -1.33,
+            "necessity": 0.06
+          },
+          "DA_VoidStaff": {
+            "play_rate": 0.603,
+            "avg_rank": 2.94,
+            "delta": -1.38,
+            "necessity": 0.13
+          },
+          "DA_SpearOfShojin": {
+            "play_rate": 0.354,
+            "avg_rank": 2.99,
+            "delta": -1.33,
+            "necessity": -0.01
+          },
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.238,
+            "avg_rank": 2.95,
+            "delta": -1.37,
+            "necessity": -0.03
+          }
+        }
+      },
+      {
+        "id": "DA_KSante19",
+        "name": "奎桑提",
+        "freq": 0.87,
+        "avg_tier": 2.0,
+        "avg_items": 0.7,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.66,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_Heartsteel19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.102,
+            "avg_rank": 3.37,
+            "delta": -0.95,
+            "necessity": -0.33
+          }
+        }
+      },
+      {
+        "id": "DA_Lillia19",
+        "name": "莉莉娅",
+        "freq": 0.86,
+        "avg_tier": 2.5,
+        "avg_items": 0.5,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.82,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_KDA19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.077,
+            "avg_rank": 3.15,
+            "delta": -1.17,
+            "necessity": 0.01
+          }
+        }
+      },
+      {
+        "id": "DA_Leona19",
+        "name": "蕾欧娜",
+        "freq": 0.82,
+        "avg_tier": 1.5,
+        "avg_items": 0.9,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.5,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_KDA19",
+          "DA_Manager19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.096,
+            "avg_rank": 2.93,
+            "delta": -1.39,
+            "necessity": -0.45
+          }
+        }
+      }
+    ],
+    "count": 13727,
+    "tier_rank": 6
+  },
+  {
+    "name": "天才·玛尔扎哈&拉露恩",
+    "score": 55.17,
+    "rawScore": 41.38,
+    "tier": "T2",
+    "avgRank": 4.3,
+    "top4Rate": 0.534,
+    "top1Rate": 0.136,
+    "playRate": 0.179,
+    "top1Share": 0.006,
+    "top4Share": 0.006,
+    "risk": 0.163,
+    "sampleAdjustedAvgRank": 4.387,
+    "sampleAdjustedTop4Rate": 0.519,
+    "sampleAdjustedTop1Rate": 0.131,
+    "sampleAdjustedRisk": 0.188,
+    "sampleConfidence": 0.5,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Malzahar19",
+        "name": "玛尔扎哈",
+        "freq": 0.87,
+        "avg_tier": 3.0,
+        "avg_items": 3.0,
+        "cost": 3,
+        "is_mc": true,
+        "needs_3star": true,
+        "stability": 1.0,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Malzahar19_UniqueTrait",
+          "DA_Prodigy19"
+        ],
+        "items": {
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.856,
+            "avg_rank": 3.44,
+            "delta": -0.86,
+            "necessity": -0.01
+          },
+          "DA_StrikersFlail": {
+            "play_rate": 0.58,
+            "avg_rank": 3.39,
+            "delta": -0.91,
+            "necessity": 0.11
+          },
+          "DA_RabadonsDeathcap": {
+            "play_rate": 0.468,
+            "avg_rank": 3.38,
+            "delta": -0.92,
+            "necessity": 0.11
+          },
+          "DA_HextechGunblade": {
+            "play_rate": 0.316,
+            "avg_rank": 3.41,
+            "delta": -0.89,
+            "necessity": 0.03
+          },
+          "DA_ArchangelsStaff": {
+            "play_rate": 0.162,
+            "avg_rank": 3.45,
+            "delta": -0.85,
+            "necessity": -0.04
+          },
+          "DA_GiantSlayer": {
+            "play_rate": 0.156,
+            "avg_rank": 3.32,
+            "delta": -0.98,
+            "necessity": 0.12
+          }
+        }
+      },
+      {
+        "id": "DA_Alune19",
+        "name": "拉露恩",
+        "freq": 0.87,
+        "avg_tier": 1.7,
+        "avg_items": 2.8,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.71,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Heartsteel19",
+          "DA_Manager19",
+          "DA_Prodigy19"
+        ],
+        "items": {
+          "DA_Morellonomicon": {
+            "play_rate": 0.446,
+            "avg_rank": 3.2,
+            "delta": -1.1,
+            "necessity": 0.27
+          },
+          "DA_SpearOfShojin": {
+            "play_rate": 0.318,
+            "avg_rank": 3.44,
+            "delta": -0.86,
+            "necessity": -0.2
+          },
+          "DA_VoidStaff": {
+            "play_rate": 0.318,
+            "avg_rank": 3.54,
+            "delta": -0.76,
+            "necessity": -0.28
+          },
+          "DA_RedBuff": {
+            "play_rate": 0.221,
+            "avg_rank": 3.45,
+            "delta": -0.85,
+            "necessity": -0.16
+          },
+          "DA_BlueBuff": {
+            "play_rate": 0.214,
+            "avg_rank": 3.27,
+            "delta": -1.03,
+            "necessity": 0.02
+          },
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.213,
+            "avg_rank": 3.13,
+            "delta": -1.17,
+            "necessity": 0.18
+          },
+          "DA_GiantSlayer": {
+            "play_rate": 0.151,
+            "avg_rank": 3.36,
+            "delta": -0.94,
+            "necessity": -0.08
+          }
+        }
+      },
+      {
+        "id": "DA_Lux19",
+        "name": "拉克丝",
+        "freq": 0.69,
+        "avg_tier": 1.9,
+        "avg_items": 0.4,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.65,
+        "slot_weight": 1,
+        "traits": [
+          "DA_IonicSpark19",
+          "DA_Prodigy19"
+        ],
+        "items": {
+          "DA_GiantSlayer": {
+            "play_rate": 0.025,
+            "avg_rank": 3.39,
+            "delta": -0.91,
+            "necessity": -0.31
+          }
+        }
+      },
+      {
+        "id": "DA_Neeko19",
+        "name": "妮蔻",
+        "freq": 0.73,
+        "avg_tier": 1.9,
+        "avg_items": 0.2,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.62,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Encore19",
+          "DA_KDA19",
+          "DA_Prodigy19"
+        ],
+        "items": {
+          "DA_ChaliceOfPower": {
+            "play_rate": 0.013,
+            "avg_rank": 2.69,
+            "delta": -1.61,
+            "necessity": 0.45
+          }
+        }
+      },
+      {
+        "id": "DA_Ekko19",
+        "name": "艾克",
+        "freq": 0.87,
+        "avg_tier": 2.4,
+        "avg_items": 1.7,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.81,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_Prodigy19",
+          "DA_TrueDamage19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.298,
+            "avg_rank": 3.52,
+            "delta": -0.78,
+            "necessity": -0.54
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.159,
+            "avg_rank": 3.34,
+            "delta": -0.96,
+            "necessity": -0.11
+          }
+        }
+      },
+      {
+        "id": "DA_Braum19",
+        "name": "布隆",
+        "freq": 0.72,
+        "avg_tier": 2.4,
+        "avg_items": 1.3,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.81,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Illbeats19",
+          "DA_Juggernaut19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.15,
+            "avg_rank": 3.39,
+            "delta": -0.91,
+            "necessity": -0.38
+          }
+        }
+      },
+      {
+        "id": "DA_Amumu19",
+        "name": "阿木木",
+        "freq": 0.71,
+        "avg_tier": 2.7,
+        "avg_items": 2.8,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.91,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Amumu19_UniqueTrait"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.783,
+            "avg_rank": 3.28,
+            "delta": -1.02,
+            "necessity": -0.09
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.454,
+            "avg_rank": 3.19,
+            "delta": -1.11,
+            "necessity": 0.12
+          },
+          "TFT_Emblem_CHANGEME": {
+            "play_rate": 0.348,
+            "avg_rank": 3.0,
+            "delta": -1.3,
+            "necessity": 0.42
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.26,
+            "avg_rank": 3.47,
+            "delta": -0.83,
+            "necessity": -0.31
+          },
+          "DA_Crownguard": {
+            "play_rate": 0.166,
+            "avg_rank": 3.29,
+            "delta": -1.01,
+            "necessity": -0.07
+          }
+        }
+      }
+    ],
+    "count": 7180,
+    "tier_rank": 7
+  },
+  {
+    "name": "心之钢·拉露恩&阿狸",
+    "score": 55.07,
+    "rawScore": 41.31,
+    "tier": "T2",
+    "avgRank": 4.41,
+    "top4Rate": 0.522,
+    "top1Rate": 0.118,
+    "playRate": 0.592,
+    "top1Share": 0.018,
+    "top4Share": 0.021,
+    "risk": 0.185,
+    "sampleAdjustedAvgRank": 4.425,
+    "sampleAdjustedTop4Rate": 0.518,
+    "sampleAdjustedTop1Rate": 0.12,
+    "sampleAdjustedRisk": 0.192,
+    "sampleConfidence": 0.767,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Alune19",
+        "name": "拉露恩",
+        "freq": 0.86,
+        "avg_tier": 2.0,
+        "avg_items": 3.0,
+        "cost": 4,
+        "is_mc": true,
+        "needs_3star": false,
+        "stability": 0.97,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Heartsteel19",
+          "DA_Manager19",
+          "DA_Prodigy19"
+        ],
+        "items": {
+          "DA_Morellonomicon": {
+            "play_rate": 0.485,
+            "avg_rank": 3.84,
+            "delta": -0.57,
+            "necessity": 0.26
+          },
+          "DA_SpearOfShojin": {
+            "play_rate": 0.433,
+            "avg_rank": 3.95,
+            "delta": -0.46,
+            "necessity": 0.04
+          },
+          "DA_VoidStaff": {
+            "play_rate": 0.38,
+            "avg_rank": 3.83,
+            "delta": -0.58,
+            "necessity": 0.23
+          },
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.322,
+            "avg_rank": 4.2,
+            "delta": -0.21,
+            "necessity": -0.34
+          },
+          "DA_RedBuff": {
+            "play_rate": 0.246,
+            "avg_rank": 3.83,
+            "delta": -0.58,
+            "necessity": 0.19
+          },
+          "DA_BlueBuff": {
+            "play_rate": 0.167,
+            "avg_rank": 3.85,
+            "delta": -0.56,
+            "necessity": 0.14
+          }
+        }
+      },
+      {
+        "id": "DA_19_Ahri",
+        "name": "阿狸",
+        "freq": 0.86,
+        "avg_tier": 1.9,
+        "avg_items": 2.9,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.86,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_KDA19"
+        ],
+        "items": {
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.84,
+            "avg_rank": 3.87,
+            "delta": -0.54,
+            "necessity": 0.42
+          },
+          "DA_SpearOfShojin": {
+            "play_rate": 0.649,
+            "avg_rank": 3.85,
+            "delta": -0.56,
+            "necessity": 0.2
+          },
+          "DA_StrikersFlail": {
+            "play_rate": 0.307,
+            "avg_rank": 3.82,
+            "delta": -0.59,
+            "necessity": 0.08
+          },
+          "DA_RabadonsDeathcap": {
+            "play_rate": 0.282,
+            "avg_rank": 3.92,
+            "delta": -0.49,
+            "necessity": -0.05
+          }
+        }
+      },
+      {
+        "id": "DA_Viego19",
+        "name": "佛耶戈",
+        "freq": 0.63,
+        "avg_tier": 1.7,
+        "avg_items": 0.1,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.56,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_Mosher19",
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.014,
+            "avg_rank": 4.15,
+            "delta": -0.26,
+            "necessity": 0.9
+          }
+        }
+      },
+      {
+        "id": "DA_Leona19",
+        "name": "蕾欧娜",
+        "freq": 0.85,
+        "avg_tier": 1.8,
+        "avg_items": 1.6,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.79,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_KDA19",
+          "DA_Manager19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.281,
+            "avg_rank": 3.95,
+            "delta": -0.46,
+            "necessity": -0.45
+          }
+        }
+      },
+      {
+        "id": "DA_Malzahar19",
+        "name": "玛尔扎哈",
+        "freq": 0.83,
+        "avg_tier": 1.8,
+        "avg_items": 0.4,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.61,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Malzahar19_UniqueTrait",
+          "DA_Prodigy19"
+        ],
+        "items": {
+          "DA_Morellonomicon": {
+            "play_rate": 0.024,
+            "avg_rank": 3.63,
+            "delta": -0.78,
+            "necessity": 0.28
+          }
+        }
+      },
+      {
+        "id": "DA_KSante19",
+        "name": "奎桑提",
+        "freq": 0.83,
+        "avg_tier": 1.8,
+        "avg_items": 0.5,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.61,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_Heartsteel19"
+        ],
+        "items": {}
+      },
+      {
+        "id": "DA_Yone19",
+        "name": "永恩",
+        "freq": 0.79,
+        "avg_tier": 1.4,
+        "avg_items": 0.9,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.44,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Heartsteel19",
+          "DA_Mosher19"
+        ],
+        "items": {}
+      },
+      {
+        "id": "DA_Garen19",
+        "name": "盖伦",
+        "freq": 0.86,
+        "avg_tier": 1.9,
+        "avg_items": 2.5,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.87,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_Garen19_UniqueTrait"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.681,
+            "avg_rank": 3.91,
+            "delta": -0.5,
+            "necessity": -0.12
+          },
+          "DA_SteraksGage": {
+            "play_rate": 0.601,
+            "avg_rank": 3.77,
+            "delta": -0.64,
+            "necessity": 0.39
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.134,
+            "avg_rank": 3.87,
+            "delta": -0.54,
+            "necessity": -0.02
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.123,
+            "avg_rank": 3.88,
+            "delta": -0.53,
+            "necessity": -0.04
+          }
+        }
+      }
+    ],
+    "count": 23680,
+    "tier_rank": 8
+  },
+  {
+    "name": "摇滚恶魔·薇恩&格雷福斯",
+    "score": 54.95,
+    "rawScore": 41.21,
+    "tier": "T2",
+    "avgRank": 4.4,
+    "top4Rate": 0.531,
+    "top1Rate": 0.101,
+    "playRate": 0.685,
+    "top1Share": 0.018,
+    "top4Share": 0.024,
+    "risk": 0.2,
+    "sampleAdjustedAvgRank": 4.415,
+    "sampleAdjustedTop4Rate": 0.525,
+    "sampleAdjustedTop1Rate": 0.106,
+    "sampleAdjustedRisk": 0.203,
+    "sampleConfidence": 0.792,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Graves19",
+        "name": "格雷福斯",
+        "freq": 0.78,
+        "avg_tier": 1.8,
+        "avg_items": 2.7,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.83,
+        "slot_weight": 1,
+        "traits": [
+          "DA_OceanSong19",
+          "DA_Renegade19"
+        ],
+        "items": {
+          "DA_HandOfJustice": {
+            "play_rate": 0.517,
+            "avg_rank": 4.56,
+            "delta": 0.16,
+            "necessity": -0.1
+          },
+          "DA_SteraksGage": {
+            "play_rate": 0.517,
+            "avg_rank": 4.51,
+            "delta": 0.11,
+            "necessity": 0.02
+          },
+          "DA_StrikersFlail": {
+            "play_rate": 0.226,
+            "avg_rank": 4.29,
+            "delta": -0.11,
+            "necessity": 0.19
+          },
+          "DA_Bloodthirster": {
+            "play_rate": 0.16,
+            "avg_rank": 4.68,
+            "delta": 0.28,
+            "necessity": -0.29
+          },
+          "DA_EdgeOfNight": {
+            "play_rate": 0.159,
+            "avg_rank": 4.52,
+            "delta": 0.12,
+            "necessity": -0.11
+          },
+          "DA_Deathblade": {
+            "play_rate": 0.15,
+            "avg_rank": 4.43,
+            "delta": 0.03,
+            "necessity": -0.02
+          }
+        }
+      },
+      {
+        "id": "DA_Olaf19",
+        "name": "奥拉夫",
+        "freq": 0.82,
+        "avg_tier": 1.8,
+        "avg_items": 0.1,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.61,
+        "slot_weight": 1,
+        "traits": [
+          "DA_DemonVision19",
+          "DA_Juggernaut19",
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.006,
+            "avg_rank": 4.15,
+            "delta": -0.25,
+            "necessity": 1.94
+          }
+        }
+      },
+      {
+        "id": "DA_Pyke19",
+        "name": "派克",
+        "freq": 0.81,
+        "avg_tier": 1.2,
+        "avg_items": 0.8,
+        "cost": 5,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.22,
+        "slot_weight": 1,
+        "traits": [
+          "DA_DemonVision19",
+          "DA_Renegade19"
+        ],
+        "items": {
+          "DA_EdgeOfNight": {
+            "play_rate": 0.098,
+            "avg_rank": 4.21,
+            "delta": -0.19,
+            "necessity": 0.18
+          }
+        }
+      },
+      {
+        "id": "DA_Taric19",
+        "name": "塔里克",
+        "freq": 0.77,
+        "avg_tier": 1.8,
+        "avg_items": 0.1,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.59,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_OceanSong19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.005,
+            "avg_rank": 6.04,
+            "delta": 1.64,
+            "necessity": -1.47
+          }
+        }
+      },
+      {
+        "id": "DA_TwistedFate19",
+        "name": "崔斯特",
+        "freq": 0.42,
+        "avg_tier": 1.3,
+        "avg_items": 0.8,
+        "cost": 5,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.35,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Trickshot19",
+          "DA_TwistedFate19_UniqueTrait"
+        ],
+        "items": {
+          "DA_GuinsoosRageblade": {
+            "play_rate": 0.139,
+            "avg_rank": 3.81,
+            "delta": -0.59,
+            "necessity": 0.09
+          }
+        }
+      },
+      {
+        "id": "DA_Vayne19",
+        "name": "薇恩",
+        "freq": 0.88,
+        "avg_tier": 1.9,
+        "avg_items": 3.0,
+        "cost": 4,
+        "is_mc": true,
+        "needs_3star": false,
+        "stability": 0.92,
+        "slot_weight": 1,
+        "traits": [
+          "DA_DemonVision19",
+          "DA_Trickshot19"
+        ],
+        "items": {
+          "DA_GuinsoosRageblade": {
+            "play_rate": 0.927,
+            "avg_rank": 4.93,
+            "delta": 0.53,
+            "necessity": 0.07
+          },
+          "DA_KrakensFury": {
+            "play_rate": 0.606,
+            "avg_rank": 4.84,
+            "delta": 0.44,
+            "necessity": 0.21
+          },
+          "DA_LastWhisper": {
+            "play_rate": 0.534,
+            "avg_rank": 4.83,
+            "delta": 0.43,
+            "necessity": 0.17
+          },
+          "DA_InfinityEdge": {
+            "play_rate": 0.321,
+            "avg_rank": 5.06,
+            "delta": 0.66,
+            "necessity": -0.21
+          }
+        }
+      },
+      {
+        "id": "DA_Yorick19",
+        "name": "约里克",
+        "freq": 0.8,
+        "avg_tier": 1.8,
+        "avg_items": 1.2,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.76,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.15,
+            "avg_rank": 4.75,
+            "delta": 0.35,
+            "necessity": -0.49
+          }
+        }
+      },
+      {
+        "id": "DA_Zac19",
+        "name": "扎克",
+        "freq": 0.81,
+        "avg_tier": 1.9,
+        "avg_items": 2.7,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.89,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_OceanSong19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.645,
+            "avg_rank": 4.74,
+            "delta": 0.34,
+            "necessity": -0.1
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.415,
+            "avg_rank": 4.79,
+            "delta": 0.39,
+            "necessity": -0.21
+          },
+          "DA_Crownguard": {
+            "play_rate": 0.315,
+            "avg_rank": 4.75,
+            "delta": 0.35,
+            "necessity": -0.13
+          },
+          "DA_ProtectorsVow": {
+            "play_rate": 0.292,
+            "avg_rank": 4.58,
+            "delta": 0.18,
+            "necessity": 0.14
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.255,
+            "avg_rank": 4.66,
+            "delta": 0.26,
+            "necessity": -0.0
+          },
+          "DA_SunfireCape": {
+            "play_rate": 0.212,
+            "avg_rank": 4.61,
+            "delta": 0.21,
+            "necessity": 0.08
+          }
+        }
+      },
+      {
+        "id": "DA_Gnar19",
+        "name": "纳尔",
+        "freq": 0.73,
+        "avg_tier": 1.8,
+        "avg_items": 0.1,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.6,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Pentakill19",
+          "DA_Trickshot19"
+        ],
+        "items": {
+          "DA_LastWhisper": {
+            "play_rate": 0.015,
+            "avg_rank": 4.97,
+            "delta": 0.57,
+            "necessity": -0.09
+          }
+        }
+      }
+    ],
+    "count": 27384,
+    "tier_rank": 9
+  },
+  {
+    "name": "K/DA·奇亚娜&伊芙琳",
+    "score": 54.94,
+    "rawScore": 41.2,
+    "tier": "T2",
+    "avgRank": 4.31,
+    "top4Rate": 0.539,
+    "top1Rate": 0.127,
+    "playRate": 0.27,
+    "top1Share": 0.009,
+    "top4Share": 0.01,
+    "risk": 0.226,
+    "sampleAdjustedAvgRank": 4.375,
+    "sampleAdjustedTop4Rate": 0.525,
+    "sampleAdjustedTop1Rate": 0.127,
+    "sampleAdjustedRisk": 0.221,
+    "sampleConfidence": 0.6,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Aurora19",
+        "name": "阿萝拉",
+        "freq": 0.5,
+        "avg_tier": 1.5,
+        "avg_items": 1.8,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.53,
+        "slot_weight": 1,
+        "traits": [
+          "DA_IonicSpark19",
+          "DA_Renegade19"
+        ],
+        "items": {
+          "DA_Morellonomicon": {
+            "play_rate": 0.236,
+            "avg_rank": 4.83,
+            "delta": 0.52,
+            "necessity": -0.18
+          },
+          "DA_RedBuff": {
+            "play_rate": 0.206,
+            "avg_rank": 4.68,
+            "delta": 0.37,
+            "necessity": 0.02
+          },
+          "DA_SpearOfShojin": {
+            "play_rate": 0.156,
+            "avg_rank": 4.5,
+            "delta": 0.19,
+            "necessity": 0.22
+          }
+        }
+      },
+      {
+        "id": "DA_Ekko19",
+        "name": "艾克",
+        "freq": 0.86,
+        "avg_tier": 2.2,
+        "avg_items": 1.0,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.72,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_Prodigy19",
+          "DA_TrueDamage19"
+        ],
+        "items": {
+          "DA_Evenshroud": {
+            "play_rate": 0.151,
+            "avg_rank": 4.86,
+            "delta": 0.55,
+            "necessity": -0.12
+          }
+        }
+      },
+      {
+        "id": "DA_Evelynn19",
+        "name": "伊芙琳",
+        "freq": 0.87,
+        "avg_tier": 2.2,
+        "avg_items": 2.3,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.72,
+        "slot_weight": 1,
+        "traits": [
+          "DA_KDA19",
+          "DA_Renegade19"
+        ],
+        "items": {
+          "DA_JeweledGauntlet": {
+            "play_rate": 0.382,
+            "avg_rank": 5.03,
+            "delta": 0.72,
+            "necessity": -0.13
+          },
+          "DA_RabadonsDeathcap": {
+            "play_rate": 0.327,
+            "avg_rank": 4.94,
+            "delta": 0.63,
+            "necessity": -0.01
+          },
+          "DA_HandOfJustice": {
+            "play_rate": 0.316,
+            "avg_rank": 5.06,
+            "delta": 0.75,
+            "necessity": -0.29
+          },
+          "DA_NashorsTooth": {
+            "play_rate": 0.162,
+            "avg_rank": 4.74,
+            "delta": 0.43,
+            "necessity": 0.2
+          }
+        }
+      },
+      {
+        "id": "DA_Gragas19",
+        "name": "古拉加斯",
+        "freq": 0.86,
+        "avg_tier": 2.6,
+        "avg_items": 1.9,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.87,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_KDA19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.4,
+            "avg_rank": 5.16,
+            "delta": 0.85,
+            "necessity": -0.6
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.261,
+            "avg_rank": 4.96,
+            "delta": 0.65,
+            "necessity": -0.17
+          },
+          "DA_Evenshroud": {
+            "play_rate": 0.232,
+            "avg_rank": 4.59,
+            "delta": 0.28,
+            "necessity": 0.42
+          },
+          "DA_Crownguard": {
+            "play_rate": 0.187,
+            "avg_rank": 4.78,
+            "delta": 0.47,
+            "necessity": 0.08
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.165,
+            "avg_rank": 5.01,
+            "delta": 0.7,
+            "necessity": -0.2
+          }
+        }
+      },
+      {
+        "id": "DA_Graves19",
+        "name": "格雷福斯",
+        "freq": 0.6,
+        "avg_tier": 1.5,
+        "avg_items": 2.1,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.5,
+        "slot_weight": 1,
+        "traits": [
+          "DA_OceanSong19",
+          "DA_Renegade19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.195,
+            "avg_rank": 5.08,
+            "delta": 0.77,
+            "necessity": -0.73
+          }
+        }
+      },
+      {
+        "id": "DA_Qiyana19",
+        "name": "奇亚娜",
+        "freq": 0.87,
+        "avg_tier": 3.0,
+        "avg_items": 3.0,
+        "cost": 2,
+        "is_mc": true,
+        "needs_3star": true,
+        "stability": 0.99,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Renegade19",
+          "DA_TrueDamage19"
+        ],
+        "items": {
+          "DA_HandOfJustice": {
+            "play_rate": 0.87,
+            "avg_rank": 5.08,
+            "delta": 0.77,
+            "necessity": -0.35
+          },
+          "DA_EdgeOfNight": {
+            "play_rate": 0.852,
+            "avg_rank": 5.01,
+            "delta": 0.7,
+            "necessity": 0.17
+          },
+          "DA_Deathblade": {
+            "play_rate": 0.462,
+            "avg_rank": 5.09,
+            "delta": 0.78,
+            "necessity": -0.12
+          }
+        }
+      },
+      {
+        "id": "DA_Kennen19",
+        "name": "凯南",
+        "freq": 0.81,
+        "avg_tier": 2.0,
+        "avg_items": 0.1,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.68,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_TrueDamage19"
+        ],
+        "items": {
+          "DA_Renegade19_Emblem": {
+            "play_rate": 0.014,
+            "avg_rank": 5.33,
+            "delta": 1.02,
+            "necessity": -0.59
+          }
+        }
+      },
+      {
+        "id": "DA_KSante19",
+        "name": "奎桑提",
+        "freq": 0.74,
+        "avg_tier": 2.0,
+        "avg_items": 0.6,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.65,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Bodyguard19",
+          "DA_Heartsteel19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.071,
+            "avg_rank": 4.69,
+            "delta": 0.38,
+            "necessity": -0.06
+          }
+        }
+      }
+    ],
+    "count": 10783,
+    "tier_rank": 10
+  },
+  {
+    "name": "大触打击乐·德莱文&卡莎",
+    "score": 53.61,
+    "rawScore": 40.21,
+    "tier": "T2",
+    "avgRank": 4.48,
+    "top4Rate": 0.506,
+    "top1Rate": 0.137,
+    "playRate": 0.215,
+    "top1Share": 0.008,
+    "top4Share": 0.007,
+    "risk": 0.202,
+    "sampleAdjustedAvgRank": 4.477,
+    "sampleAdjustedTop4Rate": 0.505,
+    "sampleAdjustedTop1Rate": 0.132,
+    "sampleAdjustedRisk": 0.207,
+    "sampleConfidence": 0.545,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Draven19",
+        "name": "德莱文",
+        "freq": 0.89,
+        "avg_tier": 2.9,
+        "avg_items": 3.0,
+        "cost": 3,
+        "is_mc": true,
+        "needs_3star": true,
+        "stability": 0.96,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Illbeats19",
+          "DA_Trickshot19"
+        ],
+        "items": {
+          "DA_InfinityEdge": {
+            "play_rate": 0.862,
+            "avg_rank": 3.13,
+            "delta": -1.35,
+            "necessity": 0.29
+          },
+          "DA_SpearOfShojin": {
+            "play_rate": 0.485,
+            "avg_rank": 3.22,
+            "delta": -1.26,
+            "necessity": -0.1
+          },
+          "DA_BlueBuff": {
+            "play_rate": 0.416,
+            "avg_rank": 3.06,
+            "delta": -1.42,
+            "necessity": 0.17
+          },
+          "DA_StrikersFlail": {
+            "play_rate": 0.403,
+            "avg_rank": 3.04,
+            "delta": -1.44,
+            "necessity": 0.21
+          },
+          "DA_LastWhisper": {
+            "play_rate": 0.2,
+            "avg_rank": 3.35,
+            "delta": -1.13,
+            "necessity": -0.25
+          },
+          "DA_Deathblade": {
+            "play_rate": 0.187,
+            "avg_rank": 3.14,
+            "delta": -1.34,
+            "necessity": 0.03
+          }
+        }
+      },
+      {
+        "id": "DA_Kaisa19",
+        "name": "卡莎",
+        "freq": 0.89,
+        "avg_tier": 2.9,
+        "avg_items": 2.9,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": true,
+        "stability": 0.96,
+        "slot_weight": 1,
+        "traits": [
+          "DA_KDA19",
+          "DA_Trickshot19"
+        ],
+        "items": {
+          "DA_GuinsoosRageblade": {
+            "play_rate": 0.796,
+            "avg_rank": 3.12,
+            "delta": -1.36,
+            "necessity": -0.09
+          },
+          "DA_LastWhisper": {
+            "play_rate": 0.442,
+            "avg_rank": 2.85,
+            "delta": -1.63,
+            "necessity": 0.2
+          },
+          "DA_IllBeats19_Emblem": {
+            "play_rate": 0.325,
+            "avg_rank": 3.26,
+            "delta": -1.22,
+            "necessity": -0.46
+          },
+          "DA_RedBuff": {
+            "play_rate": 0.319,
+            "avg_rank": 2.64,
+            "delta": -1.84,
+            "necessity": 0.43
+          },
+          "DA_KrakensFury": {
+            "play_rate": 0.22,
+            "avg_rank": 2.98,
+            "delta": -1.5,
+            "necessity": -0.11
+          }
+        }
+      },
+      {
+        "id": "DA_Vayne19",
+        "name": "薇恩",
+        "freq": 0.68,
+        "avg_tier": 1.6,
+        "avg_items": 1.0,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.61,
+        "slot_weight": 1,
+        "traits": [
+          "DA_DemonVision19",
+          "DA_Trickshot19"
+        ],
+        "items": {
+          "DA_GuinsoosRageblade": {
+            "play_rate": 0.158,
+            "avg_rank": 2.09,
+            "delta": -2.39,
+            "necessity": 0.1
+          }
+        }
+      },
+      {
+        "id": "DA_Illaoi19",
+        "name": "俄洛伊",
+        "freq": 0.8,
+        "avg_tier": 2.1,
+        "avg_items": 0.7,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.7,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Frontman19",
+          "DA_Illbeats19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.07,
+            "avg_rank": 3.21,
+            "delta": -1.27,
+            "necessity": -0.38
+          }
+        }
+      },
+      {
+        "id": "DA_Olaf19",
+        "name": "奥拉夫",
+        "freq": 0.54,
+        "avg_tier": 1.9,
+        "avg_items": 0.1,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.63,
+        "slot_weight": 1,
+        "traits": [
+          "DA_DemonVision19",
+          "DA_Juggernaut19",
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_Component_NegatronCloak": {
+            "play_rate": 0.01,
+            "avg_rank": 2.53,
+            "delta": -1.95,
+            "necessity": 0.15
+          }
+        }
+      },
+      {
+        "id": "DA_Swain19",
+        "name": "斯维因",
+        "freq": 0.52,
+        "avg_tier": 2.3,
+        "avg_items": 1.4,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.78,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_DemonVision19",
+          "DA_Frontman19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.145,
+            "avg_rank": 2.92,
+            "delta": -1.56,
+            "necessity": -0.59
+          }
+        }
+      },
+      {
+        "id": "DA_Braum19",
+        "name": "布隆",
+        "freq": 0.89,
+        "avg_tier": 2.7,
+        "avg_items": 2.7,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.91,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Illbeats19",
+          "DA_Juggernaut19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.749,
+            "avg_rank": 3.11,
+            "delta": -1.37,
+            "necessity": -0.1
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.424,
+            "avg_rank": 3.03,
+            "delta": -1.45,
+            "necessity": -0.06
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.335,
+            "avg_rank": 3.08,
+            "delta": -1.4,
+            "necessity": -0.1
+          },
+          "DA_Crownguard": {
+            "play_rate": 0.235,
+            "avg_rank": 2.97,
+            "delta": -1.51,
+            "necessity": 0.04
+          },
+          "DA_SteadfastHeart": {
+            "play_rate": 0.169,
+            "avg_rank": 2.88,
+            "delta": -1.6,
+            "necessity": 0.12
+          }
+        }
+      },
+      {
+        "id": "DA_Gragas19",
+        "name": "古拉加斯",
+        "freq": 0.55,
+        "avg_tier": 2.0,
+        "avg_items": 0.4,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.66,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_KDA19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.043,
+            "avg_rank": 2.59,
+            "delta": -1.89,
+            "necessity": 0.27
+          }
+        }
+      }
+    ],
+    "count": 8601,
+    "tier_rank": 11
+  },
+  {
+    "name": "海之歌·艾希&璐璐",
+    "score": 53.38,
+    "rawScore": 40.03,
+    "tier": "T2",
+    "avgRank": 4.38,
+    "top4Rate": 0.539,
+    "top1Rate": 0.085,
+    "playRate": 0.197,
+    "top1Share": 0.004,
+    "top4Share": 0.007,
+    "risk": 0.268,
+    "sampleAdjustedAvgRank": 4.425,
+    "sampleAdjustedTop4Rate": 0.522,
+    "sampleAdjustedTop1Rate": 0.105,
+    "sampleAdjustedRisk": 0.242,
+    "sampleConfidence": 0.523,
+    "samplePriorWeight": 7180.0,
+    "units": [
+      {
+        "id": "DA_Ashe19",
+        "name": "艾希",
+        "freq": 0.89,
+        "avg_tier": 2.9,
+        "avg_items": 2.9,
+        "cost": 2,
+        "is_mc": true,
+        "needs_3star": true,
+        "stability": 0.97,
+        "slot_weight": 1,
+        "traits": [
+          "DA_OceanSong19",
+          "DA_Swiftstriker19"
+        ],
+        "items": {
+          "DA_LastWhisper": {
+            "play_rate": 0.682,
+            "avg_rank": 4.51,
+            "delta": 0.13,
+            "necessity": 0.19
+          },
+          "DA_InfinityEdge": {
+            "play_rate": 0.635,
+            "avg_rank": 4.42,
+            "delta": 0.04,
+            "necessity": 0.35
+          },
+          "DA_Deathblade": {
+            "play_rate": 0.427,
+            "avg_rank": 4.36,
+            "delta": -0.02,
+            "necessity": 0.31
+          },
+          "DA_GuinsoosRageblade": {
+            "play_rate": 0.28,
+            "avg_rank": 5.08,
+            "delta": 0.7,
+            "necessity": -0.71
+          },
+          "DA_KrakensFury": {
+            "play_rate": 0.211,
+            "avg_rank": 4.64,
+            "delta": 0.26,
+            "necessity": -0.15
+          }
+        }
+      },
+      {
+        "id": "DA_Lulu19",
+        "name": "璐璐",
+        "freq": 0.64,
+        "avg_tier": 2.6,
+        "avg_items": 2.5,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.87,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_GlitterBomb19"
+        ],
+        "items": {
+          "DA_SpearOfShojin": {
+            "play_rate": 0.526,
+            "avg_rank": 4.11,
+            "delta": -0.27,
+            "necessity": 0.07
+          },
+          "DA_ArchangelsStaff": {
+            "play_rate": 0.508,
+            "avg_rank": 4.13,
+            "delta": -0.25,
+            "necessity": 0.01
+          },
+          "DA_BlueBuff": {
+            "play_rate": 0.42,
+            "avg_rank": 4.11,
+            "delta": -0.27,
+            "necessity": -0.03
+          },
+          "DA_AdaptiveHelm": {
+            "play_rate": 0.158,
+            "avg_rank": 4.04,
+            "delta": -0.34,
+            "necessity": -0.02
+          }
+        }
+      },
+      {
+        "id": "DA_Ziggs19",
+        "name": "吉格斯",
+        "freq": 0.65,
+        "avg_tier": 2.3,
+        "avg_items": 0.5,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.77,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_GlitterBomb19",
+          "DA_Swiftstriker19"
+        ],
+        "items": {
+          "DA_GuinsoosRageblade": {
+            "play_rate": 0.058,
+            "avg_rank": 4.24,
+            "delta": -0.14,
+            "necessity": -0.09
+          }
+        }
+      },
+      {
+        "id": "DA_Syndra19",
+        "name": "辛德拉",
+        "freq": 0.6,
+        "avg_tier": 1.9,
+        "avg_items": 0.5,
+        "cost": 3,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.64,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Choreographer19",
+          "DA_OceanSong19"
+        ],
+        "items": {
+          "DA_Morellonomicon": {
+            "play_rate": 0.044,
+            "avg_rank": 3.88,
+            "delta": -0.5,
+            "necessity": 0.17
+          }
+        }
+      },
+      {
+        "id": "DA_Taric19",
+        "name": "塔里克",
+        "freq": 0.76,
+        "avg_tier": 2.4,
+        "avg_items": 1.0,
+        "cost": 1,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.81,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_OceanSong19"
+        ],
+        "items": {
+          "DA_SunfireCape": {
+            "play_rate": 0.13,
+            "avg_rank": 4.01,
+            "delta": -0.37,
+            "necessity": 0.28
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.126,
+            "avg_rank": 4.17,
+            "delta": -0.21,
+            "necessity": 0.01
+          }
+        }
+      },
+      {
+        "id": "DA_Annie19",
+        "name": "安妮",
+        "freq": 0.65,
+        "avg_tier": 2.8,
+        "avg_items": 2.8,
+        "cost": 2,
+        "is_mc": false,
+        "needs_3star": true,
+        "stability": 0.92,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Arcanist19",
+          "DA_IonicSpark19",
+          "DA_Juggernaut19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.819,
+            "avg_rank": 4.31,
+            "delta": -0.07,
+            "necessity": 0.26
+          },
+          "DA_Crownguard": {
+            "play_rate": 0.533,
+            "avg_rank": 4.19,
+            "delta": -0.19,
+            "necessity": 0.28
+          },
+          "DA_WarmogsArmor": {
+            "play_rate": 0.287,
+            "avg_rank": 4.45,
+            "delta": 0.07,
+            "necessity": -0.24
+          },
+          "DA_SpiritVisage": {
+            "play_rate": 0.256,
+            "avg_rank": 4.41,
+            "delta": 0.03,
+            "necessity": -0.17
+          }
+        }
+      },
+      {
+        "id": "DA_Yorick19",
+        "name": "约里克",
+        "freq": 0.19,
+        "avg_tier": 1.5,
+        "avg_items": 1.3,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.55,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_Pentakill19"
+        ],
+        "items": {
+          "DA_ThiefsGloves": {
+            "play_rate": 0.128,
+            "avg_rank": 1.72,
+            "delta": -2.66,
+            "necessity": 0.46
+          }
+        }
+      },
+      {
+        "id": "DA_Zac19",
+        "name": "扎克",
+        "freq": 0.51,
+        "avg_tier": 1.3,
+        "avg_items": 1.2,
+        "cost": 4,
+        "is_mc": false,
+        "needs_3star": false,
+        "stability": 0.35,
+        "slot_weight": 1,
+        "traits": [
+          "DA_Juggernaut19",
+          "DA_OceanSong19"
+        ],
+        "items": {
+          "DA_GargoyleStoneplate": {
+            "play_rate": 0.168,
+            "avg_rank": 4.09,
+            "delta": -0.29,
+            "necessity": -0.73
+          }
+        }
+      }
+    ],
+    "count": 7867,
+    "tier_rank": 12
+  }
+]

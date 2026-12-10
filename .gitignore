@@ -1,0 +1,15 @@
+# 构建产物：每次由 build_all.py 重新生成，不入库
+dist/
+deploy/
+deploy.zip
+
+# 旧的单文件版本，已被多页构建取代
+/index.html
+/*.bak*
+*.bak_lazy
+
+# 缓存与临时文件
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

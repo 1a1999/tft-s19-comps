@@ -1,0 +1,15 @@
+# 统一换行，避免 Windows 提交的文件在 Linux 上跑出 ^M 之类的问题
+* text=auto
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.txt text eol=lf
+# 图片按二进制处理，避免被当成文本转换
+*.jpg binary
+*.png binary
+*.webp binary
+*.avif binary
+*.zip binary

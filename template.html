@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<title>S19 双端阵容库 · 金铲铲 + 云顶实测 | 棱彩音乐盛典</title>
+<meta name="description" content="金铲铲与云顶之弈 S19 双端阵容库：铲端含主C出装、运营节奏与阵容码，云顶含钻石 I+ 实排 AVP/前四率/出场率。343 条强化符文、24 张奖励机制表，每套阵容标注该抢的符文，图标齐全，手机可查。">
+<meta name="theme-color" content="#0a0c11">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c11'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23c99bff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23f0c14b'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="S19 双端阵容库 · 金铲铲 + 云顶实测">
+<meta property="og:description" content="铲端 9 套（含码与运营节奏）· 云顶 12 套实测（AVP/前四率/样本）· 343 条符文 · 24 张奖励表，每套标注该抢的符文。">
+<meta property="og:image" content="og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0a0c11; --card:#13171f; --card2:#1a2029; --line:#242b38;
+  --text:#e9ecf2; --dim:#8b94a6; --dim2:#5d6577;
+  --t0:#ff4757; --t05:#ffa726; --t1:#4aa3f0; --t2:#7b8494;
+  --prism:#c99bff; --gold:#f0c14b; --silver:#a8b8c8;
+}
+body{background:var(--bg);color:var(--text);font:400 15px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 64px}
+header{padding:34px 0 0;border-bottom:1px solid var(--line)}
+.kicker{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--dim2);letter-spacing:.08em}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--t0);box-shadow:0 0 0 3px rgba(255,71,87,.14)}
+h1{font-size:29px;font-weight:600;letter-spacing:-.01em;margin:11px 0 8px}
+.sub{color:var(--dim);font-size:13.5px;max-width:660px}
+.sub b{color:var(--text);font-weight:600}
+.warn{display:flex;gap:10px;align-items:flex-start;margin:16px 0 0;padding:11px 14px;background:rgba(255,167,38,.06);border:1px solid rgba(255,167,38,.2);border-radius:10px;font-size:12.5px;line-height:1.65;color:#d9b47e}
+.warn svg{flex:none;margin-top:2px}
+
+/* 导航 */
+.tabs{display:flex;gap:2px;margin-top:18px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;font:inherit;font-size:13.5px;font-weight:500;color:var(--dim);background:transparent;border:0;border-bottom:2px solid transparent;padding:10px 16px;cursor:pointer;transition:.15s;white-space:nowrap}
+.tab:hover{color:var(--text)}
+.tab.on{color:var(--text);border-bottom-color:var(--text)}
+.tab .n{font-size:11px;color:var(--dim2);margin-left:5px}
+
+/* 工具条 */
+.bar{position:sticky;top:0;z-index:20;background:rgba(10,12,17,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:20px}
+.bar-in{max-width:1180px;margin:0 auto;padding:0 20px;display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.chips{display:flex;gap:6px;flex-wrap:wrap;flex:1 1 auto;min-width:0}
+.chip{border:1px solid var(--line);background:transparent;color:var(--dim);font:inherit;font-size:12.5px;padding:5px 12px;border-radius:8px;cursor:pointer;transition:.15s;white-space:nowrap}
+.chip:hover{border-color:#39424f;color:var(--text)}
+.chip.on{background:var(--card2);border-color:#4a5464;color:var(--text)}
+.chip .n{color:var(--dim2);margin-left:5px}
+.search{margin-left:auto;flex:1;min-width:170px;max-width:270px}
+.search input{width:100%;background:var(--card);border:1px solid var(--line);color:var(--text);font:inherit;font-size:13px;padding:7px 11px;border-radius:8px;outline:none}
+.search input:focus{border-color:#3d4756}
+.search input::placeholder{color:var(--dim2)}
+.count{font-size:12.5px;color:var(--dim2);margin-bottom:15px}
+.count b{color:var(--dim)}
+
+/* 阵容卡 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(346px,1fr));gap:15px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 17px;position:relative;overflow:hidden;transition:.16s}
+.card:hover{border-color:#333c4b}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--t2)}
+.card[data-tier="T0"]::before{background:var(--t0)}
+.card[data-tier="T0.5"]::before{background:var(--t05)}
+.card[data-tier="T1"]::before{background:var(--t1)}
+.card[data-src="cloud"]{background:#111722;border-color:rgba(74,163,240,.16)}
+.head{display:flex;align-items:center;gap:8px;margin-bottom:11px}
+.tier{font-size:11px;font-weight:700;padding:2px 7px;border-radius:5px;background:rgba(123,132,148,.14);color:var(--t2);flex:none}
+.card[data-tier="T0"] .tier{background:rgba(255,71,87,.14);color:var(--t0)}
+.card[data-tier="T0.5"] .tier{background:rgba(255,167,38,.14);color:var(--t05)}
+.card[data-tier="T1"] .tier{background:rgba(74,163,240,.14);color:var(--t1)}
+.name{font-size:16.5px;font-weight:600;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.src{font-size:10px;padding:1px 6px;border-radius:4px;flex:none;border:1px solid;margin-left:auto;white-space:nowrap}
+.src.local{color:#7fd1a0;border-color:rgba(46,204,113,.3);background:rgba(46,204,113,.07)}
+.src.cloud{color:#8fb8e8;border-color:rgba(74,163,240,.3);background:rgba(74,163,240,.07)}
+
+/* 羁绊 + 弈子 */
+.traits{display:flex;gap:9px;margin-bottom:11px;flex-wrap:wrap}
+.trait{display:flex;align-items:center;gap:4px;font-size:11.5px;color:#b9c1d0;background:rgba(255,255,255,.04);border-radius:14px;padding:2px 9px 2px 4px}
+.trait img{width:17px;height:17px;object-fit:contain;opacity:.92}
+.units{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:12px}
+.unit{width:72px;flex:0 0 72px;position:relative;overflow:hidden}
+.unit .pic{width:72px;height:36px;border-radius:5px;overflow:hidden;background:#0d1117;display:block}
+.unit .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.unit .nm{display:block;width:100%;font-size:10px;color:var(--dim);text-align:center;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.unit .cost{position:absolute;right:2px;top:2px;font-size:8.5px;font-weight:700;line-height:1;padding:2px 3px;border-radius:3px;background:rgba(0,0,0,.72)}
+.c1{color:#9aa4b4}.c2{color:#5fce8f}.c3{color:#5ba8f5}.c4{color:#c48cf0}.c5{color:#f0c14b}.c7{color:#ff6b6b}
+
+.open{font-size:12.5px;color:var(--dim);margin-bottom:11px;padding-bottom:10px;border-bottom:1px solid var(--line);line-height:1.55}
+.open span{color:var(--dim2);margin-right:5px}
+.steps{display:flex;flex-direction:column;margin-bottom:11px}
+.step{display:flex;gap:9px;position:relative;padding-bottom:9px}
+.step:last-child{padding-bottom:0}
+.step::before{content:"";position:absolute;left:22px;top:15px;bottom:0;width:1px;background:var(--line)}
+.step:last-child::before{display:none}
+.tag{flex:none;width:45px;text-align:center;font-size:10.5px;font-weight:600;color:var(--dim);background:var(--card2);border-radius:5px;padding:1px 0;height:19px;line-height:17px;z-index:1}
+.step p{font-size:12.8px;line-height:1.55;color:#c3cad6;padding-top:1px}
+.note{font-size:12.5px;line-height:1.6;color:var(--dim);padding:0 0 9px 54px}
+.note:last-child{padding-bottom:0}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:11px}
+.tg{font-size:10.5px;color:var(--dim);background:rgba(139,148,166,.1);padding:1px 7px;border-radius:20px}
+.cloudrow{display:flex;gap:5px 12px;flex-wrap:wrap;margin-bottom:11px;padding:8px 10px;background:rgba(74,163,240,.05);border:1px solid rgba(74,163,240,.15);border-radius:8px}
+.cloudrow .kv{font-size:11.5px;color:var(--dim)}
+.cloudrow .kv b{color:#a9c8ea;font-weight:600;margin-left:3px}
+.cloudrow .memo{font-size:11.5px;color:var(--dim2);flex-basis:100%}
+.srcline{font-size:10.5px;color:var(--dim2);margin-bottom:5px;letter-spacing:.03em}
+/* 主C出装 */
+.eq{margin-bottom:11px}
+.eq .h{font-size:10.5px;color:var(--dim2);margin-bottom:5px;letter-spacing:.03em}
+.eq .h b{color:#b9c1d0;font-weight:600}
+.eqrow{display:flex;gap:7px;flex-wrap:wrap}
+.eqi{display:flex;flex-direction:column;align-items:center;width:52px;gap:2px}
+.eqi img,.eqi .ph{width:36px;height:36px;border-radius:6px;background:#0d1117;border:1px solid var(--line);object-fit:cover}
+.eqi .nm{font-size:9.5px;color:var(--dim);text-align:center;line-height:1.25;width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* 主C装备胜率表（云顶实测） */
+.eqs{margin-bottom:11px;padding:9px 10px;background:rgba(240,193,75,.045);border:1px solid rgba(240,193,75,.15);border-radius:9px}
+.eqs .eh{display:flex;align-items:baseline;gap:6px;font-size:10.5px;color:#c9b489;margin-bottom:5px}
+.eqs .eh b{color:var(--gold);font-weight:600;font-size:11.5px}
+.eqs .eh .leg{margin-left:auto;font-size:9.5px;color:var(--dim2)}
+.eqh{display:flex;gap:7px;font-size:9px;color:#5d6577;padding:1px 0 2px;letter-spacing:.03em}
+.eqh .ic{width:24px;flex:none}
+.eqh .en{flex:1 1 auto;min-width:0}
+.eqh .ep{width:46px;text-align:right;flex:none;white-space:nowrap}
+.eqh .ed{width:46px;text-align:right;flex:none;white-space:nowrap}
+.eqh .eb{width:36px;text-align:center;flex:none;white-space:nowrap}
+.eqr{display:flex;align-items:center;gap:7px;padding:2.5px 0;font-size:11.5px}
+.eqr>img{width:24px;height:24px;border-radius:5px;flex:none;background:#0d1117;object-fit:cover}
+.eqr>.ph{width:24px;height:24px;border-radius:5px;flex:none;background:#0d1117;border:1px dashed var(--line)}
+.eqr .en{flex:1 1 auto;min-width:0;color:#dfe4ec;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.eqr .ep{width:46px;text-align:right;color:var(--dim);font-variant-numeric:tabular-nums;flex:none}
+.eqr .ep .lows{color:#ffa726;font-style:normal}
+.eqr .ed{width:46px;text-align:right;font-variant-numeric:tabular-nums;flex:none;color:var(--dim)}
+.eqr .ed.g{color:#4ade80}
+.eqr .ed.b{color:#ff7b8a}
+.eqr .eb{width:36px;text-align:center;font-size:10px;border-radius:4px;padding:1px 0;flex:none;line-height:1.5}
+.eqr .eb.core{background:rgba(240,193,75,.16);color:var(--gold)}
+.eqr .eb.ok{background:rgba(139,148,166,.12);color:var(--dim)}
+.eqr .eb.bad{background:rgba(255,71,87,.14);color:#ff7b8a}
+.eqs .note{font-size:9.5px;color:var(--dim2);margin-top:6px;line-height:1.5}
+
+/* ---------- 装备排行 ---------- */
+.rk{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;max-width:860px}
+.rk .rkh{display:flex;align-items:center;gap:9px;padding:9px 14px;font-size:9.5px;color:var(--dim2);letter-spacing:.05em;background:rgba(255,255,255,.018)}
+.rk .rkh .hpos{width:20px;flex:none;text-align:right}
+.rk .rkh .hic{width:30px;flex:none}
+.rk .rkh .hnm{flex:1 1 auto;min-width:0}
+.rk .rkh .hbar{width:104px;flex:none;text-align:center}
+.rk .rkh .hvl{width:42px;flex:none;text-align:right}
+.rk .ri{border-top:1px solid rgba(255,255,255,.04)}
+.rk .ri:first-of-type{border-top:0}
+.rk .row{display:flex;align-items:center;gap:10px;padding:7px 14px;cursor:pointer;transition:background .12s}
+.rk .row:hover{background:rgba(255,255,255,.024)}
+.rk .row.open{background:rgba(240,193,75,.045)}
+.rk .pos{width:20px;flex:none;text-align:right;font-size:11.5px;color:var(--dim2);font-variant-numeric:tabular-nums}
+.rk .pos.top{color:var(--gold);font-weight:700}
+.rk .ic{width:30px;height:30px;flex:none;border-radius:6px;background:#0d1117;object-fit:cover}
+.rk .ic.ph{border:1px dashed var(--line)}
+.rk .nm{flex:1 1 auto;min-width:0}
+.rk .nm b{display:block;font-size:13.5px;font-weight:600;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}
+.rk .nm small{display:block;font-size:10.5px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.rk .nm small .lb{font-weight:600}
+.lb-s{color:var(--gold)} .lb-c{color:#c9b489} .lb-n{color:var(--dim)}
+.lb-x{color:var(--dim2)} .lb-warn{color:#ff7b8a} .lb-good{color:#4ade80}
+.rk .bar{width:104px;flex:none;height:7px;background:rgba(255,255,255,.085);border-radius:4px;position:relative;box-shadow:inset 0 0 0 1px rgba(255,255,255,.04)}
+.rk .bar:before{content:"";position:absolute;left:50%;top:-3px;width:1px;height:12px;background:rgba(255,255,255,.16)}
+.rk .bar i{position:absolute;top:0;height:7px;border-radius:3px}
+.rk .bar i.p{background:linear-gradient(90deg,#8a6b1f,var(--gold))}
+.rk .bar i.n{background:#7a3f47}
+.rk .vl{width:42px;flex:none;text-align:right;font-size:12px;font-variant-numeric:tabular-nums;color:var(--dim)}
+.rk .vl.p{color:var(--gold)}
+.rk .vl.n{color:#ff7b8a}
+.rk .det{display:none;padding:2px 14px 12px 61px;border-top:0}
+.rk .det.on{display:block}
+.rk .det .du{display:flex;flex-wrap:wrap;gap:5px}
+.rk .det .du span{font-size:10.5px;color:var(--dim);background:rgba(255,255,255,.045);border-radius:5px;padding:2.5px 7px;white-space:nowrap}
+.rk .det .du span b{color:#dfe4ec;font-weight:600}
+.rk .det .du span.mc{border:1px solid rgba(240,193,75,.3);color:#d8c07a}
+.rk .det .dn{font-size:9.5px;color:var(--dim2);margin-top:6px;line-height:1.55}
+.rkgroup{margin-top:20px}
+.rkgroup .gh{font-size:11.5px;color:var(--dim);margin-bottom:8px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.rkgroup .gh b{color:var(--text);font-weight:600}
+.rkgroup .gh em{font-style:normal;font-size:10.5px;color:var(--dim2)}
+.rkthin{font-size:10.5px;color:var(--dim2);line-height:1.7;margin-top:10px}
+.rkthin span{color:var(--dim)}
+.rkintro{max-width:860px;background:linear-gradient(180deg,rgba(240,193,75,.055),rgba(240,193,75,.015));border:1px solid rgba(240,193,75,.16);border-radius:12px;padding:12px 14px;margin-bottom:16px;font-size:11.5px;color:#c4bba9;line-height:1.65}
+.rkintro b{color:var(--gold)}
+.rkintro .hi{color:#dfe4ec}
+.eqs .note b{color:#c9b489}
+.codewrap{display:flex;gap:7px;align-items:center}
+.code{flex:1;min-width:0;font:11px/1.5 ui-monospace,Consolas,monospace;color:var(--dim2);background:#0d1117;border:1px solid var(--line);border-radius:6px;padding:6px 9px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.copy{flex:none;font:inherit;font-size:12px;font-weight:500;color:#0a0c11;background:#d7dce6;border:0;padding:6px 13px;border-radius:6px;cursor:pointer;transition:.15s}
+.copy:hover{background:#fff}
+.copy.ok{background:#2ecc71;color:#04120a}
+.nocode{font-size:12px;color:var(--dim2);padding:6px 0}
+.nocode em{font-style:normal;color:#6b7486}
+
+/* 强化符文 */
+.auggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(288px,1fr));gap:11px;align-items:start}
+.aug{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-left-width:3px;border-radius:10px;padding:11px 12px;cursor:pointer;transition:.15s}
+.aug:hover{background:var(--card2)}
+.aug[data-r="棱彩"]{border-left-color:var(--prism)}
+.aug[data-r="黄金"]{border-left-color:var(--gold)}
+.aug[data-r="白银"]{border-left-color:var(--silver)}
+.aug img{width:44px;height:44px;border-radius:7px;flex:none;background:#0d1117}
+.aug .ph{width:44px;height:44px;border-radius:7px;flex:none;background:#0d1117;border:1px dashed var(--line)}
+.aug .body{min-width:0;flex:1}
+.aug .t1{display:flex;align-items:center;gap:6px}
+.aug .nm{font-size:13.5px;font-weight:600;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.aug .rr{font-size:9.5px;padding:0 5px;border-radius:3px;flex:none}
+.aug[data-r="棱彩"] .rr{color:var(--prism);background:rgba(201,155,255,.12)}
+.aug[data-r="黄金"] .rr{color:var(--gold);background:rgba(240,193,75,.12)}
+.aug[data-r="白银"] .rr{color:var(--silver);background:rgba(168,184,200,.12)}
+.aug .ds{font-size:11.8px;line-height:1.5;color:var(--dim);margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.aug.exp .ds{-webkit-line-clamp:unset;display:block}
+.aug .st{font-size:10px;color:var(--dim2);margin-top:3px}
+.aug .tbl{font-size:10px;color:#7fa8d8;margin-top:2px;text-decoration:underline;text-underline-offset:2px}
+.aug .tbl:hover{color:#a9c8ea}
+.rc{scroll-margin-top:70px}
+
+/* 奖励 */
+.rw{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:14px;margin-bottom:26px;align-items:start}
+.rc{background:linear-gradient(180deg,rgba(201,155,255,.06),transparent 40%),var(--card);border:1px solid rgba(201,155,255,.18);border-radius:14px;padding:15px 16px}
+.rc[data-ty="text"]{background:var(--card);border-color:var(--line)}
+.rc[data-ty="units"]{background:linear-gradient(180deg,rgba(74,163,240,.06),transparent 40%),var(--card);border-color:rgba(74,163,240,.18)}
+.rc[data-c="4"],.rc[data-c="5"],.rc[data-c="6"]{grid-column:1/-1}
+.rc[data-c="4"] .rt,.rc[data-c="5"] .rt,.rc[data-c="6"] .rt{table-layout:fixed}
+.rc .top{display:flex;gap:11px;align-items:flex-start;margin-bottom:10px}
+.rc img.big{width:46px;height:46px;border-radius:9px;flex:none;background:#0d1117}
+.rc h3{font-size:15.5px;font-weight:600;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.rc .meta{font-size:11px;color:var(--prism);margin-top:3px}
+.rc[data-ty="text"] .meta{color:var(--dim2)}
+.rc[data-ty="units"] .meta{color:#8fb8e8}
+.rc .eff{font-size:12.5px;color:#cfd6e2;line-height:1.6;margin-bottom:11px}
+.rt{width:100%;border-collapse:collapse;font-size:12px}
+.rt td{padding:6px 4px;border-top:1px solid var(--line);vertical-align:top}
+.rt td.p{width:54px;color:var(--prism);font-weight:600;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rc[data-ty="text"] .rt td:first-child{color:#c3cad6;font-weight:600}
+.rt .txt{color:#b9c1d0;line-height:1.5;word-break:break-word}
+.rt .it{display:inline-flex;align-items:center;gap:4px;background:rgba(255,255,255,.05);border-radius:5px;padding:1px 6px 1px 2px;margin:2px 3px 0 0;color:#c3cad6;white-space:nowrap}
+.rt .it img,.rt .it .svg{width:18px;height:18px;border-radius:3px;flex:none;background:#0d1117;display:flex;align-items:center;justify-content:center}
+.rt .it b{color:#fff;font-weight:600;margin-left:1px}
+.rt .it img.rd{width:30px;height:18px;object-fit:cover;border-radius:3px}
+.secs{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:6px 16px;align-items:start}
+.stg{font-size:11.5px;color:var(--dim);margin:13px 0 3px;padding-top:9px;border-top:1px solid var(--line);font-weight:600}
+.stg:first-child{margin-top:0;padding-top:0;border-top:0}
+.more{width:100%;text-align:left;font:inherit;font-size:12px;color:#7fa8d8;background:transparent;border:0;border-top:1px solid var(--line);padding:8px 0 0;margin-top:6px;cursor:pointer}
+.more:hover{color:#a9c8ea}
+.dup{font-size:9.5px;color:var(--dim2);border:1px solid var(--line);border-radius:4px;padding:0 5px}
+.umini{display:flex;gap:6px;flex-wrap:wrap}
+.um{display:flex;flex-direction:column;align-items:center;width:56px;gap:2px}
+.um img{width:34px;height:34px;border-radius:50%;background:#0d1117;object-fit:cover}
+.um .nm{font-size:9.5px;color:var(--dim);text-align:center;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;width:100%}
+.um .em{font-size:9px;color:#c99bff;text-align:center;line-height:1.2;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trrow{border-top:1px solid var(--line);padding:8px 0;display:flex;gap:9px;align-items:center}
+.trrow:first-of-type{border-top:0}
+.trrow .an{font-size:12px;font-weight:600;flex:none;width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trrow .pics{display:flex;gap:3px;flex-wrap:wrap}
+.trrow .pics img{width:26px;height:26px;border-radius:4px;background:#0d1117;object-fit:cover}
+.trrow .arw{color:var(--dim2);font-size:11px}
+
+/* 端切换 */
+.endsel{display:flex;gap:5px;margin:17px 0 0;padding:4px;background:var(--card);border:1px solid var(--line);border-radius:11px;width:fit-content}
+.endsel button{font:inherit;font-size:13px;font-weight:600;color:var(--dim);background:transparent;border:0;padding:7px 18px;border-radius:8px;cursor:pointer;transition:.15s}
+.endsel button.on{background:var(--card2);color:var(--text)}
+.endsel button .n{font-size:11px;color:var(--dim2);margin-left:5px;font-weight:400}
+/* 云端实排指标 */
+.mrow{display:flex;gap:6px 14px;flex-wrap:wrap;margin-bottom:11px;padding:9px 11px;background:rgba(74,163,240,.05);border:1px solid rgba(74,163,240,.15);border-radius:9px}
+.mrow .kv{font-size:11.5px;color:var(--dim)}
+.mrow .kv b{color:#a9c8ea;font-weight:600;margin-left:3px;font-variant-numeric:tabular-nums}
+.mrow .smp{font-size:10.5px;color:var(--dim2);flex-basis:100%}
+.mrow .smp em{font-style:normal;color:#8fb8e8}
+/* 趋势 */
+.mrow .trw{font-size:10.5px;color:var(--dim2);flex-basis:100%;display:flex;gap:7px;flex-wrap:wrap;align-items:baseline;margin-top:-2px}
+.mrow .trw i{font-style:normal;font-weight:600;font-variant-numeric:tabular-nums}
+.mrow .trw i.up{color:#7fd1a0}
+.mrow .trw i.dn{color:#ff7b8a}
+/* 详情页入口 */
+.more{display:block;text-align:center;margin-top:11px;padding:7px 0;font-size:12px;color:var(--dim);border:1px solid var(--line);border-radius:8px;text-decoration:none;transition:.15s}
+.more:hover{color:var(--text);border-color:#39424f;background:var(--card2);text-decoration:none}
+.udet{display:block;width:100%;font-size:9px;color:var(--dim2);text-align:center;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.unit.mc .pic{box-shadow:0 0 0 1.5px var(--gold)}
+/* 推荐符文 */
+.rec{margin-bottom:11px;padding:9px 10px;background:rgba(201,155,255,.05);border:1px solid rgba(201,155,255,.16);border-radius:9px}
+.rec .rh{font-size:10.5px;color:#b39bdc;letter-spacing:.03em;margin-bottom:5px}
+.rec .ri{display:flex;gap:7px;align-items:center;padding:3px 0;font-size:12px;line-height:1.35}
+.rec .ri img{width:20px;height:20px;border-radius:4px;flex:none;background:#0d1117}
+.rec .ri .rn{font-weight:600;color:#dcd2ea;flex:none;max-width:132px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rec .ri .rw{font-size:10.5px;color:var(--dim2);flex:1;min-width:0;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.rec .ri .ro{font-size:10px;color:#7fa8d8;flex:none;align-self:flex-start;margin-top:1px}
+
+.empty{text-align:center;padding:60px 20px;color:var(--dim2);font-size:14px}
+footer{margin-top:38px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--dim2);line-height:1.8}
+footer b{color:var(--dim)}
+.hide{display:none}
+
+@media(max-width:640px){
+  .wrap{padding:0 13px 52px}
+  h1{font-size:23px}
+  .grid,.auggrid,.rw{grid-template-columns:1fr}
+  .search{margin-left:0;max-width:none;width:100%;order:3}
+  .bar-in{padding:0 13px}
+  .tab{padding:9px 12px;font-size:13px}
+  .unit{width:60px;flex:0 0 60px}
+  .unit .pic{width:60px;height:30px}
+  .rk .bar,.rk .rkh .hbar{width:62px}
+  .rk .row,.rk .rkh{gap:8px;padding-left:11px;padding-right:11px}
+  .rk .rk{padding:0}
+  .rk .det{padding-left:52px;padding-right:11px}
+  .rk .vl{width:38px;font-size:11.5px}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="kicker"><i class="dot"></i>S19 · 棱彩音乐盛典</div>
+  <h1 id="hTitle">金铲铲 · S19 阵容与符文库</h1>
+  <div class="endsel" id="endsel">
+    <button data-end="jcc" class="on">金铲铲<span class="n" id="nJcc">0</span></button>
+    <button data-end="pc">云顶之弈<span class="n" id="nPc">0</span></button>
+  </div>
+  <p class="sub" id="sub"></p>
+  <div class="warn">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffa726" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div id="warnText"></div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button class="tab on" data-tab="comps">阵容库<span class="n" id="tComp">0</span></button>
+    <button class="tab" data-tab="equips" id="tabEq">装备排行<span class="n" id="tEq">0</span></button>
+    <button class="tab" data-tab="augs">强化符文<span class="n" id="tAug">0</span></button>
+    <button class="tab" data-tab="rewards">奖励机制<span class="n" id="tRw">0</span></button>
+  </nav>
+</header>
+
+<div class="bar" id="bar">
+  <div class="bar-in">
+    <div class="chips" id="chips"></div>
+    <div class="search"><input id="q" type="search" placeholder="搜阵容 / 符文 / 奖励表"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="count" id="count"></div>
+  <section id="sec-comps"><div class="grid" id="grid"></div></section>
+  <section id="sec-equips" class="hide"><div id="rkwrap"></div></section>
+  <section id="sec-augs" class="hide"><div class="auggrid" id="auggrid"></div></section>
+  <section id="sec-rewards" class="hide"><div id="rwrap"></div></section>
+  <div class="empty hide" id="empty">没有匹配的内容，换个关键词试试</div>
+
+  <footer>
+    <div><b>数据口径</b>：铲端＝攻略口径 + 实战整理，没有公开数据 API，能确认的阵容码才展示；云顶＝Riot 官方 API 排位实排（钻石 I+，每 6 小时采集）。<b>两端数值不可互相套用。</b></div>
+    <div><b>赛季校验</b>：每条阵容的弈子、羁绊、海克斯名都与 S19 素材库（93 弈子 / 50 羁绊 / 342 海克斯）比对过，旧赛季内容已剔除。</div>
+    <div><b>推荐符文</b>：由符文描述文本匹配阵容的弈子名、羁绊、费用与运营节奏得出，每条都标注命中依据；没有文本依据的阵容不硬凑推荐。</div>
+    <div><b>主C装备胜率</b>（仅云顶板块）：出场＝该弈子带这件装备的场次占比；Δ＝带它之后的名次变化，<b>负值更好</b>；必要性为负说明不如不带。出场率低于 10% 的装备样本少、波动大，只作参考。</div>
+    <div><b>强化符文</b>：名称、效果、稀有度、出现阶段来自 tftips 的 Set19 简中数据；图标取自本地素材库（6 条缺图已用虚线占位）；带奖励表的符文在卡片上标注，可到「奖励机制」页看明细。</div>
+    <div><b>奖励明细</b>：全部 24 张奖励表（含金蛋、混沌召唤、意料之中的意外、棱彩巡演、扩展包、强化宝盒等）来自 tftips 的 Set19 简中数据表，物品名已按本地素材库对齐国服译名。</div>
+    <div style="margin-top:9px">有问题欢迎在评论区指出</div>
+  </footer>
+</main>
+
+<script>
+const DATA = /*__DATA__*/;
+const IMG = /*__IMG__*/;
+</script>
+<script>
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $ = id => document.getElementById(id);
+let tab = "comps", curTier = "全部", curRar = "全部", kw = "", end = "jcc", curEq = "全部";
+const pool = () => DATA.comps.filter(c => c.end === end);
+
+/* ---------- 阵容 ---------- */
+const TIERS = ["全部","T0","T0.5","T1","T2","T3"];
+
+function unitHTML(u){
+  const src = IMG.units[u.n];
+  const cost = u.c ? `<i class="cost c${u.c}">${u.c}</i>` : "";
+  return `<div class="unit"><span class="pic">${src?`<img src="${src}" alt="${esc(u.n)}" loading="lazy">`:""}</span>
+    <span class="nm">${esc(u.n)}</span>${cost}</div>`;
+}
+function traitHTML(t){
+  const src = IMG.traits[t];
+  return `<span class="trait">${src?`<img loading="lazy" decoding="async" src="${src}" alt="">`:""}${esc(t)}</span>`;
+}
+const STAT_KEYS = ["AVP","前四","吃鸡","出场","样本"];
+function statsHTML(s){
+  const p = String(s).split("｜");
+  const kv = p.slice(0,5).map((x,i)=>`<span class="kv">${STAT_KEYS[i]}<b>${esc(x.replace(/^(AVP|前四|吃鸡|出场|n=)/,"").replace(/^=/,""))}</b></span>`).join("");
+  const memo = p.slice(5).join("｜");
+  return `<div class="cloudrow">${kv}${memo?`<div class="memo">${esc(memo)}</div>`:""}</div>`;
+}
+function eqHTML(c){
+  if(!c.items || !c.items.length) return "";
+  const one = i => {
+    const src = i.d==="items" ? IMG.items[i.k] : (i.d==="misc" ? IMG.misc[i.k] : "");
+    const pic = src ? `<img loading="lazy" decoding="async" src="${src}" alt="${esc(i.n)}">` : `<span class="ph"></span>`;
+    return `<div class="eqi" title="${esc(i.n)}">${pic}<span class="nm">${esc(i.sn||i.n)}</span></div>`;
+  };
+  return `<div class="eq"><div class="h">主C出装 · <b>${esc(c.itemWho)}</b></div>
+    <div class="eqrow">${c.items.map(one).join("")}</div></div>`;
+}
+function eqStatsHTML(c){
+  if(!c.eqs || !c.eqs.length) return "";
+  const rank = e => e.nd >= 0.15 ? "core" : (e.nd >= -0.05 ? "ok" : "bad");
+  const lab  = e => e.nd >= 0.15 ? "核心" : (e.nd >= -0.05 ? "可用" : "别带");
+  const dcb  = e => e.d <= -0.1 ? "g" : (e.d >= 0.1 ? "b" : "");
+  const rows = c.eqs.map(e=>{
+    const low = e.p < 10 ? '<i class="lows">*</i>' : "";
+    const tip = `${e.n} · 出场 ${e.p}% · 带它时均名 ${e.a} · 名次变化 ${e.d} · 必要性 ${e.nd}`;
+    return `<div class="eqr" title="${esc(tip)}">
+      ${e.ic?`<img loading="lazy" decoding="async" src="${e.ic}" alt="">`:'<span class="ph"></span>'}
+      <span class="en">${esc(e.n)}</span>
+      <span class="ep">${e.p}%${low}</span>
+      <span class="ed ${dcb(e)}">${e.d>0?"+":""}${e.d.toFixed(2)}</span>
+      <span class="eb ${rank(e)}">${lab(e)}</span></div>`;
+  }).join("");
+  return `<div class="eqs"><div class="eh">主C装备胜率 · <b>${esc(c.eqWho)}</b><span class="leg">按出场率排序</span></div>
+    <div class="eqh"><span class="ic"></span><span class="en">装备</span><span class="ep">出场</span><span class="ed">Δ</span><span class="eb">必要</span></div>
+    ${rows}
+    <div class="note">Δ 负值更好；“必要”负值表示不如不带；出场 &lt;10% 波动大（标 <i style="color:#ffa726;font-style:normal">*</i>）</div></div>`;
+}
+/* ---------- 装备排行（云顶专属） ---------- */
+const fmtG = n => n >= 10000 ? (n/10000).toFixed(1) + "万" : String(n);
+const EQLAB = {"强核心":"lb-s","核心":"lb-c","一般":"lb-n","可替代":"lb-x","心理安慰":"lb-warn","被低估":"lb-good"};
+const EQLABS = ["全部","强核心","核心","一般","可替代","心理安慰","纹章"];
+const sgn = v => Math.abs(v) < 0.005 ? "0.00" : (v>0?"+":"") + v.toFixed(2);
+
+function eqRowHTML(e){
+  const w = Math.min(Math.abs(e.nd)/0.30, 1) * 50;
+  const bar = e.nd >= 0
+    ? `<i class="p" style="left:50%;width:${w}%"></i>`
+    : `<i class="n" style="right:50%;width:${w}%"></i>`;
+  const lb = e.tag ? `<span class="${EQLAB[e.tag]}">${e.tag}</span>` : `<span class="${EQLAB[e.lab]}">${e.lab}</span>`;
+  const us = e.u.map(x => `<span class="${x.mc?"mc":""}"><b>${esc(x.n)}</b>${x.mc?" 主C":""} · ${sgn(x.nd)}</span>`).join("");
+  return `<div class="ri">
+    <div class="row">
+      <span class="pos${e.rank&&e.rank<=3?" top":""}">${e.rank||""}</span>
+      ${e.ic?`<img class="ic" loading="lazy" decoding="async" src="${e.ic}" alt="">`:'<span class="ic ph"></span>'}
+      <span class="nm"><b>${esc(e.n)}</b><small>${lb} · ${fmtG(e.g)} 场 · ${e.nu} 个弈子</small></span>
+      <span class="bar">${bar}</span>
+      <span class="vl ${e.nd>=0.005?"p":(e.nd<=-0.005?"n":"")}">${sgn(e.nd)}</span>
+    </div>
+    <div class="det">
+      <div class="du">${us}</div>
+      <div class="dn">带上它时平均名次 ${e.a.toFixed(2)}，名次变化 ${sgn(e.d)}（负值更好）。标签里的数字是<b>该弈子</b>带这件装备时的必要性，不是全榜值。</div>
+    </div>
+  </div>`;
+}
+function rkTable(list){
+  return `<div class="rk"><div class="rkh">
+      <span class="hpos">#</span><span class="hic"></span><span class="hnm">装备 · 分档 / 使用量</span>
+      <span class="hbar">必要性</span><span class="hvl"></span></div>
+    ${list.map(eqRowHTML).join("")}</div>`;
+}
+function renderEquips(){
+  const list = (curEq === "纹章" ? DATA.emblems : DATA.equips).filter(e => {
+    if(kw && !(e.n.toLowerCase().includes(kw) || e.u.some(x => x.n.toLowerCase().includes(kw)))) return false;
+    if(curEq === "全部" || curEq === "纹章") return true;
+    if(curEq === "心理安慰" || curEq === "被低估") return e.tag === curEq;
+    return e.lab === curEq;
+  });
+  const top = DATA.equips.reduce((a,b) => b.g > a.g ? b : a, DATA.equips[0]);
+  let html;
+  if(curEq === "纹章"){
+    html = `<div class="rkintro">纹章与专属装备只能给到对应阵营或弈子，跨阵容比较没有意义，所以单独放、不参与主榜排名。
+    这里只看一件事：<b>在真正用到它的那套阵容里，它到底有没有用</b>。宿主的必要性仍按缺它时的名次下滑算。</div>`;
+  } else {
+    html = `<div class="rkintro">
+      排序依据是<b>必要性</b>：缺了这件装备，平均名次会下滑多少，越高越不能省。
+      它和「带的人多不多」经常不同向——<span class="hi">${esc(top.n)} ${fmtG(top.g)} 场、${top.nu} 个弈子在带，必要性只有 ${sgn(top.nd)}</span>，
+      带得最多，缺了却不掉名次，这就是「心理安慰」。点任意一行，看你场上该给谁。
+    </div>`;
+  }
+  html += rkTable(list);
+
+  if(curEq !== "纹章" && DATA.emblems.length){
+    html += `<div class="rkgroup"><div class="gh"><b>纹章与专属</b><em>阵营限定，只在对应阵容里有意义，不与其他装备横向比较</em></div>${rkTable(DATA.emblems)}</div>`;
+  }
+  if(DATA.thin && DATA.thin.length){
+    html += `<div class="rkthin">样本不足、暂不入榜：${DATA.thin.map(e => `<span>${esc(e.n)}（${e.g} 场）</span>`).join("、")}。
+    样本低于 ${DATA.irMeta.minGames} 场时数字会被个别对局带偏，宁可不给结论。</div>`;
+  }
+  $("rkwrap").innerHTML = html;
+
+  $("rkwrap").querySelectorAll(".row").forEach(r => r.onclick = () => {
+    r.classList.toggle("open");
+    const d = r.nextElementSibling;
+    if(d) d.classList.toggle("on");
+  });
+
+  $("count").innerHTML = curEq === "纹章"
+    ? `纹章与专属 <b>${list.length}</b> 件　·　阵营限定，仅作对应阵容内的参考`
+    : `当前显示 <b>${list.length}</b> 件　·　心理安慰 <b>${DATA.equips.filter(e=>e.tag==="心理安慰").length}</b> 件　·　被低估 <b>${DATA.equips.filter(e=>e.tag==="被低估").length}</b> 件　·　数据补丁 <b>${DATA.irMeta.patch}</b>`
+      + (curEq === "全部" ? "" : `　·　<span style="color:#7a8494">名次为全榜位置</span>`);
+  $("empty").classList.toggle("hide", list.length > 0);
+}
+
+function recHTML(c){
+  if(!c.rec || !c.rec.length)
+    return `<div class="rec"><div class="rh">该抢的符文</div><div style="font-size:11.5px;color:var(--dim2);line-height:1.5">符文描述里没有与这套阵容直接相关的弈子或羁绊，不硬凑推荐</div></div>`;
+  const rows = c.rec.map(r=>{
+    const src = IMG.augs[r.n];
+    return `<div class="ri">${src?`<img loading="lazy" decoding="async" src="${src}" alt="">`:""}<span class="rn">${esc(r.n)}</span><span class="rw" title="${esc(r.why)}">${esc(r.why)}</span><span class="ro">${esc(r.o)}</span></div>`;
+  }).join("");
+  return `<div class="rec"><div class="rh">该抢的符文 · 优先 ${c.rec.length} 个</div>${rows}</div>`;
+}
+function trChip(m, name){
+  const t = (DATA.trend && DATA.trend.comps && DATA.trend.comps[name] || {}).p;
+  if(!t || t.avp===null || t.avp===undefined){
+    const d = DATA.trend && DATA.trend.meta ? DATA.trend.meta.days : 0;
+    return `<span class="trw">趋势积累中 · 第 ${Math.max(d,1)} 天</span>`;
+  }
+  const one = (v, unit, down) => {
+    if(v===null||v===undefined||Math.abs(v)<0.005) return "";
+    const good = down ? v<0 : v>0;
+    return `<i class="${good?"up":"dn"}">${v<0?"↓":"↑"}${Math.abs(v).toFixed(unit==="pt"?1:2)}${unit}</i>`;
+  };
+  const bits = [one(t.avp,"",true), one(t.top4,"pt"), one(t.play,"pt")].filter(Boolean).join("");
+  if(!bits) return `<span class="trw">较 ${t.date} 无变化</span>`;
+  return `<span class="trw">较 ${t.date} ${bits}</span>`;
+}
+function mrowHTML(m, name){
+  const kv = [["AVP",m.avp.toFixed(2)],["前四",m.top4+"%"],["吃鸡",m.top1+"%"],["出场",m.play+"%"],["样本",m.n.toLocaleString()+" 场"]]
+    .map(([k,v])=>`<span class="kv">${k}<b>${v}</b></span>`).join("");
+  const q = m.n>=5000 ? "大样本" : m.n>=1500 ? "中等样本" : "样本偏少，谨慎参考";
+  return `<div class="mrow">${kv}${trChip(m,name)}<div class="smp">档位按 AVP 重算 · 贝叶斯修正后 AVP ${m.adj} · <em>${q}</em></div></div>`;
+}
+function unitDetail(u){
+  const src = IMG.units[u.n];
+  const cost = u.c ? `<i class="cost c${u.c}">${u.c}</i>` : "";
+  const bits = [u.f+"%", u.t?u.t+"★":null].filter(Boolean).join(" ");
+  const tip = `${u.n}${u.mc?"（主C）":""} · 出现 ${u.f}%${u.t?` · 平均 ${u.t} 星`:""}${u.i?` · 平均 ${u.i} 件装备`:""}`;
+  return `<div class="unit${u.mc?" mc":""}" title="${esc(tip)}"><span class="pic">${src?`<img src="${src}" alt="${esc(u.n)}" loading="lazy">`:""}</span>
+    <span class="nm">${esc(u.n)}</span><span class="udet">${esc(bits)}</span>${cost}</div>`;
+}
+function moreHTML(c){
+  if(!c.slug) return "";
+  return `<a class="more" href="comps/${esc(c.slug)}.html">查看详情 · ${c.end==="pc"?"出装与数据":"阵容码与运营"}</a>`;
+}
+function compHTML(c){
+  if(c.end==="pc"){
+    return `<article class="card" data-tier="${esc(c.tier)}" data-src="cloud">
+      <div class="head"><span class="tier">${esc(c.tier)}</span><span class="name">${esc(c.name)}</span>
+        <span class="src cloud">实测</span></div>
+      <div class="traits">${c.traits.map(traitHTML).join("")}</div>
+      <div class="units">${(c.uinfo||c.units).map(unitDetail).join("")}</div>
+      ${mrowHTML(c.m, c.name)}
+      ${eqStatsHTML(c)}
+      ${recHTML(c)}
+      ${moreHTML(c)}
+      <div class="nocode"><em>云顶无阵容码</em>　按上述构成运营</div></article>`;
+  }
+  const steps = c.phases.map(p => p.kind === "note"
+    ? `<div class="note">${esc(p.text)}</div>`
+    : `<div class="step"><div class="tag">${esc(p.label)}</div><p>${esc(p.text)}</p></div>`).join("");
+  const codeBox = c.code
+    ? `<div class="codewrap"><div class="code" title="${esc(c.code)}">${esc(c.code)}</div><button class="copy" data-code="${esc(c.code)}">复制码</button></div>`
+    : `<div class="nocode"><em>暂无可用阵容码</em>　按下方节奏手搓</div>`;
+  const body = "";
+  return `<article class="card" data-tier="${esc(c.tier)}" data-src="local">
+    <div class="head"><span class="tier">${esc(c.tier)}</span><span class="name">${esc(c.name)}</span>
+      <span class="src local">铲端口径</span></div>
+    <div class="traits">${c.traits.map(traitHTML).join("")}</div>
+    <div class="units">${c.units.map(unitHTML).join("")}</div>
+    <div class="open"><span>开局</span>${esc(c.opening)}</div>
+    ${body}
+    ${eqHTML(c)}
+    <div class="steps">${steps}</div>
+    ${c.tags.length?`<div class="tags">${c.tags.map(t=>`<span class="tg">${esc(t)}</span>`).join("")}</div>`:""}
+    ${recHTML(c)}
+    ${codeBox}
+    ${moreHTML(c)}</article>`;
+}
+
+/* ---------- 强化符文 ---------- */
+const RARS = ["全部","棱彩","黄金","白银"];
+let augsRendered = false;
+function augHTML(a){
+  const src = IMG.augs[a.n];
+  return `<div class="aug" data-r="${a.r}" data-name="${esc(a.n)}">
+    ${src?`<img src="${src}" alt="${esc(a.n)}" loading="lazy">`:`<span class="ph"></span>`}
+    <div class="body"><div class="t1"><span class="nm">${esc(a.n)}</span><span class="rr">${a.r}</span></div>
+      <div class="ds">${esc(a.d)}</div>
+      <div class="st">出现：${a.o.join(" / ")||"—"}</div>
+      ${a.t?`<div class="tbl" data-t="${a.t}">含奖励明细表，点此查看 →</div>`:""}
+    </div></div>`;
+}
+function renderAugs(){
+  if(!augsRendered){
+    $("auggrid").innerHTML = DATA.augs.map(augHTML).join("");
+    $("auggrid").querySelectorAll(".aug").forEach(el=>el.onclick=e=>{
+      const l = e.target.closest(".tbl");
+      if(l){ setTab("rewards"); setTimeout(()=>{
+        const c = $("rwrap").querySelector(`.rc[data-s="${l.dataset.t}"]`);
+        if(c){ c.scrollIntoView({behavior:"auto",block:"start"}); c.style.outline="1px solid #c99bff"; setTimeout(()=>c.style.outline="",1800); }
+      }, 120); return; }
+      el.classList.toggle("exp");
+    });
+    augsRendered = true;
+  }
+  const list = DATA.augs.filter(a =>
+    (curRar==="全部"||a.r===curRar) &&
+    (!kw || (a.n+a.d).toLowerCase().includes(kw))
+  );
+  $("auggrid").querySelectorAll(".aug").forEach(el=>{
+    const ok = list.some(a=>a.n===el.dataset.name);
+    el.classList.toggle("hide", !ok);
+  });
+  $("count").innerHTML = `当前显示 <b>${list.length}</b> 条符文　·　棱彩 <b>${list.filter(a=>a.r==="棱彩").length}</b>　黄金 <b>${list.filter(a=>a.r==="黄金").length}</b>　白银 <b>${list.filter(a=>a.r==="白银").length}</b>`;
+  $("empty").classList.toggle("hide", list.length>0);
+}
+
+/* ---------- 奖励机制 ---------- */
+const SICON = {
+  exp:`<span class="svg"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#7fb2ff" stroke-width="2.4"><path d="m17 11-5-5-5 5M17 18l-5-5-5 5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`,
+  reroll:`<span class="svg"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#f0c14b" stroke-width="2.1"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M3 21v-5h5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`
+};
+function itemHTML(i){
+  let pic="";
+  if(i.d==="items" && IMG.items[i.k]) pic=`<img loading="lazy" decoding="async" src="${IMG.items[i.k]}" alt="">`;
+  else if(i.d==="units" && IMG.units[i.k]) pic=`<img loading="lazy" decoding="async" class="rd" src="${IMG.units[i.k]}" alt="">`;
+  else if(i.d==="augs" && IMG.augs[i.k]) pic=`<img loading="lazy" decoding="async" src="${IMG.augs[i.k]}" alt="">`;
+  else if(i.d==="misc" && IMG.misc[i.k]) pic=`<img loading="lazy" decoding="async" src="${IMG.misc[i.k]}" alt="">`;
+  else if(i.d==="svg") pic=SICON[i.k]||"";
+  return `<span class="it">${pic}${esc(i.n)}${i.q>1?`<b>×${i.q}</b>`:""}</span>`;
+}
+function rowHTML(row,isText){
+  const cells = row.map(c => (c.it && c.it.length) ? c.it.map(itemHTML).join("") : `<span class="txt">${esc(c.x)}</span>`);
+  return `<tr>${cells.map((h,k)=>`<td${k===0&&!isText?' class="p"':""}>${h}</td>`).join("")}</tr>`;
+}
+const LIMIT = 5;
+function secHTML(sec,isText,si){
+  let h = sec.l ? `<div class="stg">${esc(sec.l)}</div>` : "";
+  const rows = sec.rows;
+  const head = sec.h && sec.h.length ? `<tr>${sec.h.map(x=>`<td class="p">${esc(x)}</td>`).join("")}</tr>` : "";
+  h += `<table class="rt">${head}${rows.slice(0,LIMIT).map(r=>rowHTML(r,isText)).join("")}</table>`;
+  if(rows.length > LIMIT){
+    const id = `ex${si}`;
+    h += `<table class="rt hide" id="${id}">${rows.slice(LIMIT).map(r=>rowHTML(r,isText)).join("")}</table>
+      <button class="more" data-for="${id}" data-n="${rows.length}">展开全部 ${rows.length} 档 ▾</button>`;
+  }
+  return h;
+}
+function unitsHTML(us){
+  return `<div class="umini">${us.map(u=>{
+    const src = IMG.units[u.n];
+    return `<div class="um">${src?`<img loading="lazy" decoding="async" src="${src}" alt="${esc(u.n)}">`:`<img loading="lazy" decoding="async" alt="">`}
+      <span class="nm">${esc(u.n)}</span>${u.e?`<span class="em">${esc(u.e)}</span>`:""}</div>`;
+  }).join("")}</div>`;
+}
+function toursHTML(gs){
+  return gs.map(g=>{
+    const rows = g.rows.map(r=>{
+      const champPics = r.u.map(n=>IMG.units[n]?`<img loading="lazy" decoding="async" src="${IMG.units[n]}" alt="${esc(n)}">`:"").join("");
+      const compPics  = r.c.map(n=>IMG.items[n]?`<img loading="lazy" decoding="async" src="${IMG.items[n]}" alt="${esc(n)}">`:"").join("");
+      let nm = r.a.replace(/^棱彩巡演[：:]/,"");
+      if(nm.startsWith(g.l)) nm = nm.slice(g.l.length) || "基础档";
+      if(nm==="+") nm = "强化档";
+      return `<div class="trrow"><span class="an">${esc(nm)}</span>
+        <span class="pics">${champPics}</span>${compPics?`<span class="arw">+</span><span class="pics">${compPics}</span>`:""}</div>`;
+    }).join("");
+    return `<div class="stg">${esc(g.l)}</div>${rows}`;
+  }).join("");
+}
+function tableHTML(t,idx){
+  const isText = t.ty === "text";
+  const src = t.aug && IMG.augs[t.aug] ? `<img loading="lazy" decoding="async" class="big" src="${IMG.augs[t.aug]}" alt="">` : "";
+  const badge = t.rar ? `<span class="dup" style="color:var(--${t.rar==="棱彩"?"prism":t.rar==="黄金"?"gold":"silver"})">${t.rar}</span>` : "";
+  let body = "";
+  if(t.ty==="units") body = unitsHTML(t.units);
+  else if(t.ty==="tours") body = toursHTML(t.groups);
+  else body = `<div class="secs">${t.secs.map((s,i)=>`<div class="sec">${secHTML(s,isText,`${idx}_${i}`)}</div>`).join("")}</div>`;
+  const meta = t.aug
+    ? `${t.rar} · 对应符文「${t.aug}」${t.off?` · 出现 ${t.off}`:""}`
+    : `${t.ty==="units"?"英雄候选":t.ty==="tours"?"按羁绊分组":t.ty==="text"?"数值对照":"奖励明细"} · 共 ${t.n} 项`;
+  return `<div class="rc" data-ty="${t.ty}" data-c="${t.wide?6:(t.c||2)}" data-s="${t.s}">
+    <div class="top">${src}<div><h3>${esc(t.t)}${t.dup?' <span class="dup">与 '+esc(t.same)+' 同表</span>':""}</h3>
+      <div class="meta">${esc(meta)}</div></div></div>
+    <div class="eff">${esc(t.d)}</div>${body}</div>`;
+}
+let curRw = "全部";
+const RWTY = ["全部","物品奖励","英雄候选","棱彩巡演","数值对照"];
+const TYLAB = {"items":"物品奖励","units":"英雄候选","tours":"棱彩巡演","text":"数值对照"};
+let rwRendered = false;
+function renderTables(){
+  if(!rwRendered){
+    $("rwrap").innerHTML = `<div class="rw">${DATA.tables.map((t,i)=>tableHTML(t,i)).join("")}</div>`;
+    $("rwrap").querySelectorAll(".more").forEach(b=>b.onclick=()=>{
+      const el = $(b.dataset.for);
+      const on = el.classList.toggle("hide") === false;
+      b.textContent = on ? `收起 ▴` : `展开全部 ${b.dataset.n} 档 ▾`;
+    });
+    rwRendered = true;
+  }
+  let shown = 0;
+  $("rwrap").querySelectorAll(".rc").forEach(el=>{
+    const t = DATA.tables.find(x=>x.s===el.dataset.s);
+    const okTy = curRw==="全部" || TYLAB[t.ty]===curRw;
+    const blob = (t.t+t.d+t.aug+(t.secs?JSON.stringify(t.secs):"")+(t.units?JSON.stringify(t.units):"")+(t.groups?JSON.stringify(t.groups):"")).toLowerCase();
+    const okKw = !kw || blob.includes(kw);
+    const ok = okTy && okKw;
+    el.classList.toggle("hide", !ok);
+    if(ok) shown++;
+  });
+  if(tab!=="rewards") return;
+  $("count").innerHTML = `当前显示 <b>${shown}</b> 张奖励表　·　物品奖励 <b>${DATA.nItems}</b>　英雄候选 <b>${DATA.tables.filter(t=>t.ty==="units").length}</b>`;
+  $("empty").classList.toggle("hide", shown>0);
+}
+
+/* ---------- 切换 ---------- */
+function setTab(t){
+  tab = t;
+  document.querySelectorAll(".tab").forEach(b=>b.classList.toggle("on", b.dataset.tab===t));
+  ["comps","equips","augs","rewards"].forEach(k=>{
+    $("sec-"+k).classList.toggle("hide", k!==t);
+  });
+  $("bar").classList.toggle("hide", false);
+  $("q").placeholder = {comps: end==="pc" ? "搜阵容 / 弈子 / 装备" : "搜阵容 / 弈子",
+                        equips: "搜装备 / 弈子",
+                        augs: "搜强化符文",
+                        rewards: "搜奖励表"}[t] || "搜索";
+  if(location.hash.slice(1) !== t) history.replaceState(null,"","#"+t);
+  window.scrollTo({top:0,behavior:"instant"});
+  renderChips(); render();
+}
+function renderChips(){
+  if(tab==="comps"){
+    const p = pool();
+    $("chips").innerHTML = TIERS.map(t=>{
+      const n = t==="全部" ? p.length : p.filter(c=>c.tier===t).length;
+      if(t!=="全部" && n===0) return "";
+      return `<button class="chip${t===curTier?" on":""}" data-v="${t}">${t}<span class="n">${n}</span></button>`;
+    }).join("");
+  } else if(tab==="equips"){
+    $("chips").innerHTML = EQLABS.map(t=>{
+      const n = t==="全部" ? DATA.equips.length
+              : t==="纹章" ? DATA.emblems.length
+              : t==="心理安慰" || t==="被低估" ? DATA.equips.filter(e=>e.tag===t).length
+              : DATA.equips.filter(e=>e.lab===t).length;
+      if(t!=="全部" && n===0) return "";
+      return `<button class="chip${t===curEq?" on":""}" data-v="${t}">${t}<span class="n">${n}</span></button>`;
+    }).join("");
+  } else if(tab==="augs"){
+    $("chips").innerHTML = RARS.map(t=>{
+      const n = t==="全部" ? DATA.augs.length : DATA.augs.filter(a=>a.r===t).length;
+      return `<button class="chip${t===curRar?" on":""}" data-v="${t}">${t}<span class="n">${n}</span></button>`;
+    }).join("");
+  } else if(tab==="rewards"){
+    $("chips").innerHTML = RWTY.map(t=>{
+      const n = t==="全部" ? DATA.tables.length : DATA.tables.filter(x=>TYLAB[x.ty]===t).length;
+      if(t!=="全部" && n===0) return "";
+      return `<button class="chip${t===curRw?" on":""}" data-v="${t}">${t}<span class="n">${n}</span></button>`;
+    }).join("");
+  } else { $("chips").innerHTML = ""; }
+  $("chips").querySelectorAll(".chip[data-v]").forEach(b=>b.onclick=()=>{
+    if(tab==="comps") curTier=b.dataset.v;
+    else if(tab==="equips") curEq=b.dataset.v;
+    else if(tab==="augs") curRar=b.dataset.v;
+    else curRw=b.dataset.v;
+    renderChips(); render();
+  });
+}
+function render(){
+  if(tab==="comps"){
+    const list = pool().filter(c =>
+      (curTier==="全部"||c.tier===curTier) &&
+      (!kw || (c.name+c.opening+c.note+c.units.map(u=>u.n).join("")
+               +(c.eqs||[]).map(e=>e.n+e.sn).join("")).toLowerCase().includes(kw))
+    );
+    $("grid").innerHTML = list.map(compHTML).join("");
+    $("grid").querySelectorAll(".copy").forEach(b=>b.onclick=()=>{
+      const code=b.dataset.code;
+      const done=()=>{b.textContent="已复制";b.classList.add("ok");setTimeout(()=>{b.textContent="复制码";b.classList.remove("ok");},1400);};
+      if(navigator.clipboard && location.protocol==="https:") navigator.clipboard.writeText(code).then(done).catch(()=>fb(code,done));
+      else fb(code,done);
+    });
+    $("count").innerHTML = end==="jcc"
+      ? `当前显示 <b>${list.length}</b> 套　·　有码 <b>${list.filter(c=>c.code).length}</b> 个　·　有推荐符文 <b>${list.filter(c=>c.rec&&c.rec.length).length}</b> 套`
+      : `当前显示 <b>${list.length}</b> 套　·　样本 <b>${list.reduce((a,c)=>a+c.m.n,0).toLocaleString()}</b> 场　·　有推荐符文 <b>${list.filter(c=>c.rec&&c.rec.length).length}</b> 套`;
+    $("empty").classList.toggle("hide", list.length>0);
+  } else if(tab==="equips"){
+    renderEquips();
+  } else if(tab==="augs"){
+    renderAugs();
+  } else {
+    renderTables();
+  }
+}
+function fb(t,done){const ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){alert("复制失败，请长按手动复制");}document.body.removeChild(ta);}
+
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
+$("q").oninput = e => { kw = e.target.value.trim().toLowerCase(); render(); };
+
+/* ---------- 端切换：文案随端变化 ---------- */
+const TXT = {
+  jcc: {
+    h: "金铲铲 · S19 阵容与符文库",
+    sub: () => `共 <b>${DATA.meta.nJcc}</b> 套铲端阵容（含主C出装与阵容码）、<b>${DATA.augs.length}</b> 条强化符文、<b>${DATA.tables.length}</b> 张奖励表。全部按 S19 素材库校验过赛季。`,
+    warn: `铲端没有公开数据接口。本页阵容是攻略口径 + 长期实战整理，<b style="color:#e8c490">只保留 S19</b>，混入的 S17／S18 已剔除。强化符文与奖励表两端通用。`
+  },
+  pc: {
+    h: "云顶之弈 · S19 实测梯队",
+    sub: () => `共 <b>${DATA.meta.nPc}</b> 套在榜阵容、<b>${DATA.irMeta.nItems}</b> 件装备的必要性排行，来自 Riot 官方 API 的排位实排（钻石 I+）。当前补丁 <b>${DATA.meta.patch}</b>，每 6 小时采集。`,
+    warn: `数据口径：<b style="color:#e8c490">云顶 PC 端</b>，不是铲端，数值不可直接套用。档位不是源站字段，而是按 AVP 重算（≤3.5 T0 / ≤4.3 T1 / ≤4.5 T2）。样本不足 1500 场的阵容建议只作参考。`
+  }
+};
+function syncText(){
+  const t = TXT[end];
+  $("hTitle").textContent = t.h;
+  $("sub").innerHTML = t.sub();
+  $("warnText").innerHTML = t.warn;
+  $("nJcc").textContent = DATA.meta.nJcc;
+  $("nPc").textContent = DATA.meta.nPc;
+  $("tComp").textContent = pool().length;
+  /* 装备排行只有云顶有实测数据，铲端隐藏这个 tab */
+  $("tabEq").classList.toggle("hide", end !== "pc");
+}
+/* 支持 ?end=pc 直接打开云顶板块（便于分享） */
+const qs = new URLSearchParams(location.search);
+if(qs.get("end") === "pc"){
+  end = "pc";
+  document.querySelectorAll("#endsel button").forEach(x=>x.classList.toggle("on", x.dataset.end==="pc"));
+}
+
+document.querySelectorAll("#endsel button").forEach(b=>b.onclick=()=>{
+  if(end === b.dataset.end) return;
+  end = b.dataset.end;
+  document.querySelectorAll("#endsel button").forEach(x=>x.classList.toggle("on", x===b));
+  curTier = "全部";
+  syncText();
+  if(end !== "pc" && tab === "equips"){ setTab("comps"); return; }
+  renderChips(); render();
+});
+
+$("tEq").textContent = DATA.equips.length;
+$("tAug").textContent = DATA.augs.length;
+$("tRw").textContent = DATA.tables.length;
+syncText();
+renderChips(); render(); renderTables();
+const init = location.hash.slice(1);
+if(["comps","augs","rewards"].includes(init)) setTab(init);
+else if(init === "equips" && end === "pc") setTab("equips");
+window.addEventListener("hashchange", ()=>{const t=location.hash.slice(1); if(["comps","augs","rewards","equips"].includes(t)&&t!==tab&&!(t==="equips"&&end!=="pc")) setTab(t);});
+</script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+# 构建链只依赖 Pillow（拆图、生成 webp 用）；网络请求走标准库 urllib。
+pillow>=10.0

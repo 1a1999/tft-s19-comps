@@ -1,0 +1,92 @@
+name: 数据更新与发布
+
+# 每 6 小时抓一次数据、重建站点并发布；也可以手动点「Run workflow」立刻跑一次。
+# 时间用 UTC，20:20 UTC = 北京时间次日 04:20，错开整点，避开对方接口的高峰。
+on:
+  schedule:
+    - cron: "20 4,10,16,22 * * *"
+  workflow_dispatch:
+
+# 只读代码、写自己（回写快照）——够用即可，不要给多余权限
+permissions:
+  contents: write
+
+# 同一时间只跑一个，避免两个任务同时改 data/ 造成冲突
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+    steps:
+      - name: 取代码
+        uses: actions/checkout@v4
+
+      - name: 装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: 装依赖
+        run: pip install -r requirements.txt
+
+      - name: 构建（抓数据 → 映射 → 排行 → 快照 → 趋势 → 页面）
+        env:
+          # 配好域名后，在仓库 Settings → Variables 里加 SITE_DOMAIN，
+          # canonical / sitemap / og:url 会自动改用正式域名，无需改代码
+          SITE_DOMAIN: ${{ vars.SITE_DOMAIN }}
+        run: python build_all.py --ci
+
+      - name: 核对产物
+        run: |
+          echo "### 本次构建" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| 项目 | 结果 |" >> $GITHUB_STEP_SUMMARY
+          echo "|---|---|" >> $GITHUB_STEP_SUMMARY
+          echo "| 首页 | $(du -h deploy/index.html | cut -f1) |" >> $GITHUB_STEP_SUMMARY
+          echo "| 阵容详情页 | $(ls deploy/comps/*.html | wc -l) 个 |" >> $GITHUB_STEP_SUMMARY
+          echo "| 图标 | $(find deploy/img -name '*.webp' | wc -l) 个 |" >> $GITHUB_STEP_SUMMARY
+          echo "| 快照天数 | $(ls data/history/*.json | wc -l) 天 |" >> $GITHUB_STEP_SUMMARY
+          # 图标引用与实际文件数量必须一致，否则页面上会出现破图
+          test -f deploy/index.html || (echo "缺 index.html" && exit 1)
+          test -d deploy/comps || (echo "缺详情页目录" && exit 1)
+
+      # 快照必须回写，否则每天都是「第 1 天」，趋势永远长不出来
+      - name: 回写快照与趋势
+        run: |
+          git config user.name "tft-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "数据无变化，不提交"
+          else
+            git commit -m "data: $(date -u +%Y-%m-%d) 数据更新"
+            git push
+          fi
+
+      # 没配 Cloudflare 密钥时跳过，但仍然把产物传上来，可手动下载上传
+      - name: 发布到 Cloudflare Pages
+        if: env.CF_TOKEN != '' && env.CF_ACCOUNT != ''
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy deploy --project-name=tft-s19-comps --commit-dirty=true
+
+      - name: 未配置 Cloudflare 时的提示
+        if: env.CF_TOKEN == '' || env.CF_ACCOUNT == ''
+        run: echo "未配置 CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID，本次只构建不发布，产物见下方 Artifacts。"
+
+      - name: 保留产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-${{ github.run_number }}
+          path: deploy/
+          retention-days: 7

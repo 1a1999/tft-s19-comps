@@ -1,0 +1,253 @@
+{
+ "meta": {
+  "built": "2026-12-10 16:16",
+  "total": 40,
+  "resolved": 40,
+  "missing": 0,
+  "no_asset": [],
+  "source": "tftips 图标 × 素材库图像比对 + cdragon 官方简中"
+ },
+ "items": {
+  "DA_AdaptiveHelm": {
+   "zh": "适应性头盔",
+   "src": "cdragon",
+   "asset": "适应性头盔.png",
+   "icon": "img/i/03d64f0997.webp"
+  },
+  "DA_ArchangelsStaff": {
+   "zh": "大天使之杖",
+   "src": "cdragon",
+   "asset": "大天使之杖.png",
+   "icon": "img/i/10276fc0e3.webp"
+  },
+  "DA_Bloodthirster": {
+   "zh": "饮血剑",
+   "src": "cdragon",
+   "asset": "饮血剑.png",
+   "icon": "img/i/b085951ee3.webp"
+  },
+  "DA_BlueBuff": {
+   "zh": "蓝霸符",
+   "src": "cdragon",
+   "asset": "蓝霸符.png",
+   "icon": "img/i/d01d42b163.webp"
+  },
+  "DA_ChaliceOfPower": {
+   "zh": "能量圣杯",
+   "src": "manual",
+   "asset": "能量圣杯.png",
+   "icon": "img/i/4c009a5a70.webp"
+  },
+  "DA_Component_BFSword": {
+   "zh": "暴风大剑",
+   "src": "cdragon",
+   "asset": "暴风大剑.png",
+   "icon": "img/i/8c4cc7f5d0.webp"
+  },
+  "DA_Component_NegatronCloak": {
+   "zh": "负极斗篷",
+   "src": "cdragon",
+   "asset": "负极斗篷.png",
+   "icon": "img/i/bba623b876.webp"
+  },
+  "DA_Crownguard": {
+   "zh": "冕卫",
+   "src": "cdragon",
+   "asset": "冕卫.png",
+   "icon": "img/i/e33c2b7eb3.webp"
+  },
+  "DA_Deathblade": {
+   "zh": "死亡之刃",
+   "src": "cdragon",
+   "asset": "死亡之刃.png",
+   "icon": "img/i/85731bfac7.webp"
+  },
+  "DA_EdgeOfNight": {
+   "zh": "夜之锋刃",
+   "src": "cdragon",
+   "asset": "夜之锋刃.png",
+   "icon": "img/i/e6b3ee6c3b.webp"
+  },
+  "DA_Evenshroud": {
+   "zh": "薄暮法袍",
+   "src": "cdragon",
+   "asset": "薄暮法袍.png",
+   "icon": "img/i/c88c10094a.webp"
+  },
+  "DA_GargoyleStoneplate": {
+   "zh": "石像鬼石板甲",
+   "src": "cdragon",
+   "asset": "石像鬼石板甲.png",
+   "icon": "img/i/b73e07a398.webp"
+  },
+  "DA_GiantSlayer": {
+   "zh": "巨人杀手",
+   "src": "cdragon",
+   "asset": "巨人杀手.png",
+   "icon": "img/i/5b2e6d76d9.webp"
+  },
+  "DA_GuinsoosRageblade": {
+   "zh": "鬼索的狂暴之刃",
+   "src": "cdragon",
+   "asset": "鬼索的狂暴之刃.png",
+   "icon": "img/i/1bf5c13358.webp"
+  },
+  "DA_HandOfJustice": {
+   "zh": "正义之手",
+   "src": "cdragon",
+   "asset": "正义之手.png",
+   "icon": "img/i/92d8509ff8.webp"
+  },
+  "DA_HextechGunblade": {
+   "zh": "海克斯科技枪刃",
+   "src": "cdragon",
+   "asset": "海克斯科技枪刃.png",
+   "icon": "img/i/f99979d251.webp"
+  },
+  "DA_Hitmaker19_Emblem": {
+   "zh": "音乐制作人纹章",
+   "src": "manual",
+   "asset": "音乐制作人纹章.png",
+   "icon": "img/i/86001bfdcf.webp"
+  },
+  "DA_IllBeats19_Emblem": {
+   "zh": "大触打击乐纹章",
+   "src": "manual",
+   "asset": "大触打击乐纹章.png",
+   "icon": "img/i/fbd55c7889.webp"
+  },
+  "DA_InfinityEdge": {
+   "zh": "无尽之刃",
+   "src": "cdragon",
+   "asset": "无尽之刃.png",
+   "icon": "img/i/a4741294e2.webp"
+  },
+  "DA_JeweledGauntlet": {
+   "zh": "珠光护手",
+   "src": "cdragon",
+   "asset": "珠光护手.png",
+   "icon": "img/i/000354cc2b.webp"
+  },
+  "DA_KrakensFury": {
+   "zh": "海妖之怒",
+   "src": "cdragon",
+   "asset": "海妖之怒.png",
+   "icon": "img/i/c195bb1cc7.webp"
+  },
+  "DA_LastWhisper": {
+   "zh": "最后的轻语",
+   "src": "cdragon",
+   "asset": "最后的轻语.png",
+   "icon": "img/i/57948b58c1.webp"
+  },
+  "DA_Morellonomicon": {
+   "zh": "莫雷洛秘典",
+   "src": "cdragon",
+   "asset": "莫雷洛秘典.png",
+   "icon": "img/i/99b5a72c6e.webp"
+  },
+  "DA_NashorsTooth": {
+   "zh": "纳什之牙",
+   "src": "cdragon",
+   "asset": "纳什之牙.png",
+   "icon": "img/i/997cadfe4a.webp"
+  },
+  "DA_Pentakill19_Emblem": {
+   "zh": "五杀乐队纹章",
+   "src": "manual",
+   "asset": "五杀乐队纹章.png",
+   "icon": "img/i/0c1ef37544.webp"
+  },
+  "DA_ProtectorsVow": {
+   "zh": "圣盾使的誓约",
+   "src": "cdragon",
+   "asset": "圣盾使的誓约.png",
+   "icon": "img/i/863c0430a3.webp"
+  },
+  "DA_RabadonsDeathcap": {
+   "zh": "灭世者的死亡之帽",
+   "src": "cdragon",
+   "asset": "灭世者的死亡之帽.png",
+   "icon": "img/i/cde6bebafe.webp"
+  },
+  "DA_RedBuff": {
+   "zh": "红霸符",
+   "src": "cdragon",
+   "asset": "红霸符.png",
+   "icon": "img/i/f2694e04ec.webp"
+  },
+  "DA_Renegade19_Emblem": {
+   "zh": "非主流纹章",
+   "src": "manual",
+   "asset": "非主流纹章.png",
+   "icon": "img/i/c13f1aa531.webp"
+  },
+  "DA_SpearOfShojin": {
+   "zh": "朔极之矛",
+   "src": "cdragon",
+   "asset": "朔极之矛.png",
+   "icon": "img/i/233d948e02.webp"
+  },
+  "DA_SpiritVisage": {
+   "zh": "振奋盔甲",
+   "src": "cdragon",
+   "asset": "振奋盔甲.png",
+   "icon": "img/i/583ece7214.webp"
+  },
+  "DA_SteadfastHeart": {
+   "zh": "坚定之心",
+   "src": "cdragon",
+   "asset": "坚定之心.png",
+   "icon": "img/i/af70a99918.webp"
+  },
+  "DA_SteraksGage": {
+   "zh": "斯特拉克的挑战护手",
+   "src": "cdragon",
+   "asset": "斯特拉克的挑战护手.png",
+   "icon": "img/i/76d7a3c8ac.webp"
+  },
+  "DA_StrikersFlail": {
+   "zh": "强袭者的链枷",
+   "src": "cdragon",
+   "asset": "强袭者的链枷.png",
+   "icon": "img/i/6579b52a08.webp"
+  },
+  "DA_SunfireCape": {
+   "zh": "日炎斗篷",
+   "src": "cdragon",
+   "asset": "日炎斗篷.png",
+   "icon": "img/i/30972f39b3.webp"
+  },
+  "DA_ThiefsGloves": {
+   "zh": "窃贼手套",
+   "src": "cdragon",
+   "asset": "窃贼手套.png",
+   "icon": "img/i/ccbff765c3.webp"
+  },
+  "DA_TitansResolve": {
+   "zh": "泰坦的坚决",
+   "src": "cdragon",
+   "asset": "泰坦的坚决.png",
+   "icon": "img/i/a1c5565c0f.webp"
+  },
+  "DA_VoidStaff": {
+   "zh": "虚空之杖",
+   "src": "cdragon",
+   "asset": "虚空之杖.png",
+   "icon": "img/i/bf9dea1d63.webp"
+  },
+  "DA_WarmogsArmor": {
+   "zh": "狂徒铠甲",
+   "src": "cdragon",
+   "asset": "狂徒铠甲.png",
+   "icon": "img/i/9f5b76201d.webp"
+  },
+  "DA_Bard19_UniqueItem": {
+   "zh": "巴德的旅者号角",
+   "src": "manual",
+   "reserved": true,
+   "asset": "巴德的旅者号角.png",
+   "icon": "img/i/220fd9c424.webp"
+  }
+ }
+}
