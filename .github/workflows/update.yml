@@ -6,6 +6,13 @@ on:
   schedule:
     - cron: "20 4,10,16,22 * * *"
   workflow_dispatch:
+  # 第一次推代码上来就自动发一版；data/ 与文档的自动提交不触发，避免自己踢自己
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/**"
+      - "**/*.md"
+      - ".github/**"
 
 # 只读代码、写自己（回写快照）——够用即可，不要给多余权限
 permissions:
@@ -20,9 +27,19 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+
+    permissions:
+      contents: write   # 回写每日快照
+      pages: write      # 发布到 GitHub Pages
+      id-token: write   # Pages 部署需要
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+
     env:
-      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # 没配 SITE_DOMAIN 时自动用 GitHub Pages 地址，canonical / sitemap 才不会指错
+      SITE_DOMAIN: ${{ vars.SITE_DOMAIN || format('{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
 
     steps:
       - name: 取代码
@@ -38,10 +55,6 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: 构建（抓数据 → 映射 → 排行 → 快照 → 趋势 → 页面）
-        env:
-          # 配好域名后，在仓库 Settings → Variables 里加 SITE_DOMAIN，
-          # canonical / sitemap / og:url 会自动改用正式域名，无需改代码
-          SITE_DOMAIN: ${{ vars.SITE_DOMAIN }}
         run: python build_all.py --ci
 
       - name: 核对产物
@@ -54,7 +67,7 @@ jobs:
           echo "| 阵容详情页 | $(ls deploy/comps/*.html | wc -l) 个 |" >> $GITHUB_STEP_SUMMARY
           echo "| 图标 | $(find deploy/img -name '*.webp' | wc -l) 个 |" >> $GITHUB_STEP_SUMMARY
           echo "| 快照天数 | $(ls data/history/*.json | wc -l) 天 |" >> $GITHUB_STEP_SUMMARY
-          # 图标引用与实际文件数量必须一致，否则页面上会出现破图
+          # 关键文件缺一个就不许上线
           test -f deploy/index.html || (echo "缺 index.html" && exit 1)
           test -d deploy/comps || (echo "缺详情页目录" && exit 1)
 
@@ -71,22 +84,28 @@ jobs:
             git push
           fi
 
-      # 没配 Cloudflare 密钥时跳过，但仍然把产物传上来，可手动下载上传
-      - name: 发布到 Cloudflare Pages
-        if: env.CF_TOKEN != '' && env.CF_ACCOUNT != ''
-        uses: cloudflare/wrangler-action@v3
+      - name: 启用 Pages（首次自动开启，之后无副作用）
+        uses: actions/configure-pages@v5
         with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy deploy --project-name=tft-s19-comps --commit-dirty=true
+          enablement: true
 
-      - name: 未配置 Cloudflare 时的提示
-        if: env.CF_TOKEN == '' || env.CF_ACCOUNT == ''
-        run: echo "未配置 CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID，本次只构建不发布，产物见下方 Artifacts。"
-
-      - name: 保留产物
-        uses: actions/upload-artifact@v4
+      - name: 上传站点
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: site-${{ github.run_number }}
-          path: deploy/
-          retention-days: 7
+          path: deploy
+
+      - name: 发布
+        id: deploy
+        uses: actions/deploy-pages@v4
+
+# 以后想换成自己的域名 / Cloudflare，在下面加一步即可，其余不用动：
+#
+#      - name: 发布到 Cloudflare Pages
+#        if: vars.DEPLOY_TARGET == 'cloudflare'
+#        uses: cloudflare/wrangler-action@v3
+#        with:
+#          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+#          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+#          command: pages deploy deploy --project-name=tft-s19-comps
+#
+# 同时把上面的 SITE_DOMAIN 变量改成你的正式域名。
