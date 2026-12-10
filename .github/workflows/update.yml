@@ -1,7 +1,7 @@
 name: 数据更新与发布
 
 # 每 6 小时抓一次数据、重建站点并发布；也可以手动点「Run workflow」立刻跑一次。
-# 时间用 UTC，20:20 UTC = 北京时间次日 04:20，错开整点，避开对方接口的高峰。
+# 时间用 UTC：04/10/16/22 点的第 20 分 = 北京时间 12:20 / 18:20 / 00:20 / 06:20。
 on:
   schedule:
     - cron: "20 4,10,16,22 * * *"
@@ -31,7 +31,7 @@ jobs:
       - name: 装 Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.13"
           cache: pip
 
       - name: 装依赖
