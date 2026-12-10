@@ -154,7 +154,16 @@ def page_shell(title, desc, canonical, body, ld_json):
         '<meta name="twitter:card" content="summary_large_image">\n'
         "<style>%s</style>\n"
         '<script type="application/ld+json">%s</script>\n'
-        "</head>\n<body>\n<div class=\"wrap\">%s</div>\n</body>\n</html>\n"
+        "</head>\n<body>\n<div class=\"wrap\">%s</div>\n"
+        # 这个托管平台要求每个地址都带 sharecode，站内跳转必须自己把参数带过去，
+        # 否则点「其他阵容」会拿到 403。
+        "<script>(function(){var q=location.search;if(!q)return;"
+        "document.querySelectorAll('a[href]').forEach(function(a){"
+        "var h=a.getAttribute('href');"
+        "if(!h||/^(https?:|#|mailto:|\\/\\/)/.test(h))return;"
+        "if(h.indexOf('sharecode')>-1)return;"
+        "a.setAttribute('href',h+(h.indexOf('?')>-1?'&':'?')+q.slice(1));});})();</script>\n"
+        "</body>\n</html>\n"
     ) % (
         esc(title), esc(desc),
         ('<link rel="canonical" href="%s">\n' % esc(canonical)) if canonical else "",

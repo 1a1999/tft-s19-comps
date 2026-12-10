@@ -844,5 +844,25 @@ if(["comps","augs","rewards"].includes(init)) setTab(init);
 else if(init === "equips" && end === "pc") setTab("equips");
 window.addEventListener("hashchange", ()=>{const t=location.hash.slice(1); if(["comps","augs","rewards","equips"].includes(t)&&t!==tab&&!(t==="equips"&&end!=="pc")) setTab(t);});
 </script>
+<script>
+// 这个托管平台要求每个地址都带 sharecode，站内跳转必须自己把参数带过去，
+// 否则点「查看详情」会拿到 403。静态链接在加载时补一次，动态生成的卡片在点击瞬间补。
+(function(){
+  var q = location.search; if(!q) return;
+  function fix(a){
+    var h = a.getAttribute('href');
+    if(!h || /^(https?:|#|mailto:|\/\/)/.test(h) || h.indexOf('sharecode') > -1) return;
+    a.setAttribute('href', h + (h.indexOf('?') > -1 ? '&' : '?') + q.slice(1));
+  }
+  document.querySelectorAll('a[href]').forEach(fix);
+  // 卡片是动态渲染的，渲染完才出现的链接也要补上
+  new MutationObserver(function(){ document.querySelectorAll('a[href]').forEach(fix); })
+    .observe(document.body, {childList:true, subtree:true});
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if(a) fix(a);
+  }, true);
+})();
+</script>
 </body>
 </html>

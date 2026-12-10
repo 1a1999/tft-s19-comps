@@ -33,6 +33,7 @@ HAS_ASSETS = os.path.isdir(ASSETS)
 # (脚本, 是否允许失败继续, 说明, 是否依赖本地素材库)
 # 抓取类脚本网络抖动时不该把整条链打断，但会让页面停在上一版数据上，所以失败要显式提示。
 STEPS = [
+    ("sync_pack.py", False, "同步技能包 → data/jcc_pack.json", False),
     ("cloud_fetch.py", False, "抓云顶实排数据", False),
     ("build_item_map.py", False, "解析装备 ID → 中文", True),
     ("icon_fetch.py", True, "补齐图标", True),
